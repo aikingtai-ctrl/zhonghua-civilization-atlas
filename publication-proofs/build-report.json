@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "projectId": "appgprj_6acf2570ea648191b792eef0f38dd1c6",
-  "buildId": "61a25d41-e08d-4d09-b6fb-4352b777f69b",
-  "builtAt": "2026-11-25T03:33:18.611Z",
-  "catalogSha256": "4e8c198a385703dfacd0f4f10f1e5bf7184877022ce975308cce652c5ff1a8e5",
-  "indexSha256": "56aca926ed8c0631ee3c8b2da73b1e6fb7ca8c1206c9bb81b58a73548cfc1a00",
-  "proofs": 407,
-  "records": 44222,
+  "buildId": "d8ea7c1f-d8e3-4fb0-9f28-c4a1f0c45139",
+  "builtAt": "2026-11-30T03:08:32.951Z",
+  "catalogSha256": "52994a97c96b779e602185abf2f07e05608dce2abfad819524c92588ed21a496",
+  "indexSha256": "2e4b9dd44dd6b4ab8d3f440ef53ce0fd1050b204c1023cd0c37a09cc5e911150",
+  "proofs": 480,
+  "records": 56476,
   "unsupported": [],
   "unpublished": [],
   "unverified": [],
@@ -38,7 +38,7 @@
       "localBatchId": "aic-2026-10-27-001",
       "publicationDate": "2026-10-27",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-001.json",
-      "proofSha256": "15b942be442b0fa46d7886df7371012c89828a95e1e54fac0e65700fc0537966",
+      "proofSha256": "1847000ff408a126398bf90340661cfc26d7a82b22a2728ec9f1b2d6af0552d7",
       "recordCount": 18
     },
     {
@@ -46,7 +46,7 @@
       "localBatchId": "aic-2026-10-27-002",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-002.json",
-      "proofSha256": "7f9e6157ca93f1a6d986fc2d3dee6fc83c75b45a5f8068151c2a45b1e0099db2",
+      "proofSha256": "56ae94185054bffa773e93de610d10f44a6154aa0253fa8cb4a3b893cd448e7e",
       "recordCount": 48
     },
     {
@@ -54,7 +54,7 @@
       "localBatchId": "aic-2026-10-27-003",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-003.json",
-      "proofSha256": "8e9b91c82b5cb1c5cc97db54e3eb3d6dbf70f4cd6fa6076912faab660a93e55e",
+      "proofSha256": "8a19754f3deae8782cb983a44716d6458bd7de3e1bae7ae96de67cc73cc6e4e7",
       "recordCount": 43
     },
     {
@@ -62,7 +62,7 @@
       "localBatchId": "aic-2026-10-27-004",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-004.json",
-      "proofSha256": "b9ee4143fd33ecaf8d3857e799923a1a6735885d3f63dafbf87394053b67b1b8",
+      "proofSha256": "0aed2ed0384b16b200c87baf9d90727cd3dc67295c7e4f6e511574b773b743f2",
       "recordCount": 37
     },
     {
@@ -70,7 +70,7 @@
       "localBatchId": "aic-2026-10-27-005",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-005.json",
-      "proofSha256": "fa13c5c38cb689f9dcafcf9b08a0c4a4dee33dfcc0a22ce2b6b9d34286103c75",
+      "proofSha256": "3a1577fa425e65aaa812e211ba83476b66feed99aba4bac747709b721655b5cd",
       "recordCount": 3
     },
     {
@@ -78,7 +78,7 @@
       "localBatchId": "aic-2026-10-27-006",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-006.json",
-      "proofSha256": "6bc781918a9446dee64048ef8e0df29f3a8317d9e5e9ca3ea0d0f105b4434e54",
+      "proofSha256": "e7b345b990b5fa6a2647e5a4ad750721f2621847da33b5c62b66d98f0a1e0bbd",
       "recordCount": 49
     },
     {
@@ -86,7 +86,7 @@
       "localBatchId": "aic-2026-10-27-007",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-007.json",
-      "proofSha256": "c93145d21c2792210d49b0e48859af6968029ee1691c3dd4cd38f27b0ec31a16",
+      "proofSha256": "5cd4292ba9506b42fba76c24bb549c5c0c74bb85122ef6191542f7b7419f5a90",
       "recordCount": 31
     },
     {
@@ -94,7 +94,7 @@
       "localBatchId": "aic-2026-10-27-008",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-008.json",
-      "proofSha256": "64eb59d8047e4934f4de9ec74b9f3f577910d1c0fccb1b6e090f29ba081fba97",
+      "proofSha256": "61ab9b38706010943a7a504dd635786045c352a0734d775dcd9379476a82846f",
       "recordCount": 43
     },
     {
@@ -102,7 +102,7 @@
       "localBatchId": "aic-2026-10-27-009",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-009.json",
-      "proofSha256": "84e200187b6e80ffbb83d8e83d6e2b3d03fe0f28ac00d0e5283e3421a7decfe3",
+      "proofSha256": "9acec259a7ee0e77020758ffe60ed650e26629c020bc6c06a804b025a558b743",
       "recordCount": 41
     },
     {
@@ -110,7 +110,7 @@
       "localBatchId": "aic-2026-10-27-010",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-010.json",
-      "proofSha256": "4ffcc50380882e710dc1332c570625349e5e5d8f8d1a1bb0122a1e2818a72cd7",
+      "proofSha256": "e7d05555af7595ff63197eeb23f03d2c2cce09903afb0714be5be9c61c562455",
       "recordCount": 23
     },
     {
@@ -118,7 +118,7 @@
       "localBatchId": "aic-2026-10-27-011",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/aic/aic-2026-10-27-011.json",
-      "proofSha256": "a22198ad67328d2ba580a654381b1c67a204193511338da954869e0119161df4",
+      "proofSha256": "c32b8af79be28adefa1bbe95f4e4c4528bd94edf056cfa9cc1eb5b36bf067927",
       "recordCount": 25
     },
     {
@@ -126,7 +126,7 @@
       "localBatchId": "aic-2026-11-09-001",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-2026-11-09-001.json",
-      "proofSha256": "4dfe11e8e5f79740bb5fd20efd2ee865e20602a91c32df4f50a9f3d4137bffa2",
+      "proofSha256": "7f130912f1ab0efeab70a129f7d19786dcc011bb1d69f10638ae277ef8ca7660",
       "recordCount": 10
     },
     {
@@ -134,7 +134,7 @@
       "localBatchId": "aic-queue-2026-10-30-001",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-001.json",
-      "proofSha256": "96cce26bb77702cc96e3a711fc9581bff5b5c1b5610ebe3fb5359efa6a5b8111",
+      "proofSha256": "32609af8a5da937edb13c7b4556b402550a2c38991afdb93b920751b3a6c7195",
       "recordCount": 17
     },
     {
@@ -142,7 +142,7 @@
       "localBatchId": "aic-queue-2026-10-30-002",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-002.json",
-      "proofSha256": "358edfdd640823a918a211031389a80132311770042ceab3f1fb35046c6a6665",
+      "proofSha256": "efa12955da077a840987e9608c1c11d41037a514a13227d2c9c9a0cd8b602d32",
       "recordCount": 17
     },
     {
@@ -150,7 +150,7 @@
       "localBatchId": "aic-queue-2026-10-30-003",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-003.json",
-      "proofSha256": "b52d4a25297fc66afd838d90edd2bfcb4436079fa408a4bf87b5e114563bf45b",
+      "proofSha256": "f874ecb3e9471c7f53642df1375253580afefb1358ebf00494f7abcce7522a69",
       "recordCount": 17
     },
     {
@@ -158,7 +158,7 @@
       "localBatchId": "aic-queue-2026-10-30-004",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-004.json",
-      "proofSha256": "ea22fe7da8d3f58273117451fb4e8932c78c67e0c468104c6aa93b167d1c254c",
+      "proofSha256": "28dc5e05d177ca05d0c6c3246f57fbcccabcdf13aa03e987f9e2685222b6d50f",
       "recordCount": 15
     },
     {
@@ -166,7 +166,7 @@
       "localBatchId": "aic-queue-2026-10-30-005",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-005.json",
-      "proofSha256": "a3ad4ce53526a958b8da8a809a7e73ec89290a233dd79bd56848ee42d6dcc50f",
+      "proofSha256": "7023eb3a21cae100eaab0f72ccc7daf24ea696b5c8234b10d97390e13eefa261",
       "recordCount": 15
     },
     {
@@ -174,7 +174,7 @@
       "localBatchId": "aic-queue-2026-10-30-006",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-006.json",
-      "proofSha256": "c582b0f1a34b084e806371fc97d5a1fdb1a2ba4227d18ff28fefa143b29f8e22",
+      "proofSha256": "e37f3ff1982b42df397f39918ee88e68f6481d509dcdcd98dca9d07f03aa0da0",
       "recordCount": 14
     },
     {
@@ -182,7 +182,7 @@
       "localBatchId": "aic-queue-2026-10-30-007",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-007.json",
-      "proofSha256": "3c57c880dd58ddb2153a8603b34700bf2836eeca91108947baa1424ff7054ecd",
+      "proofSha256": "d98275fa2cbf5db9ac3d8be4fdb655dabcf642d4d623207a2e0b89cf1f2fb502",
       "recordCount": 14
     },
     {
@@ -190,7 +190,7 @@
       "localBatchId": "aic-queue-2026-10-30-008",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-008.json",
-      "proofSha256": "81db031d390e331bd5d309d00b95702a0e5d53a79fad94a7b2daf57219c7e08b",
+      "proofSha256": "950a13b5dc1f7d264c2c00388a29e44e8149b930e1af49cdb4343decffea8b08",
       "recordCount": 14
     },
     {
@@ -198,7 +198,7 @@
       "localBatchId": "aic-queue-2026-10-30-009",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-009.json",
-      "proofSha256": "19d90934c35501ada65d32b93dbbeddcc9da6c1caa99959f1bd17035e0a4c13c",
+      "proofSha256": "f1e0185753bd797507ecd5f6f679772ba00731fe8866a42b8d7197a9799ff7da",
       "recordCount": 13
     },
     {
@@ -206,7 +206,7 @@
       "localBatchId": "aic-queue-2026-10-30-010",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-010.json",
-      "proofSha256": "885165453dd10568d8df3bbaa0c26580874f662aaefb260708c79f8c12891d63",
+      "proofSha256": "59db52d760dec7f332931c899aad82c1e7416f7b8beaebf4ec7b096709ec04ae",
       "recordCount": 13
     },
     {
@@ -214,7 +214,7 @@
       "localBatchId": "aic-queue-2026-10-30-011",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-011.json",
-      "proofSha256": "cc281b4ca84f8ab63d868ae7e063a4407c97a118378239f8aafdf059a6a8753d",
+      "proofSha256": "8572836409bcdd727ca3ae8b9c2259013c2cc3d1414dd76706960dabad103ee6",
       "recordCount": 13
     },
     {
@@ -222,7 +222,7 @@
       "localBatchId": "aic-queue-2026-10-30-012",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-012.json",
-      "proofSha256": "c075ae8342caaf747d7010dfe2c3240f6521c40b89308a01958afff0223bc0aa",
+      "proofSha256": "71aa15639c43315276e3d1bff385ea9ac5785e222370ec4dc0de6006332b95d8",
       "recordCount": 13
     },
     {
@@ -230,7 +230,7 @@
       "localBatchId": "aic-queue-2026-10-30-013",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-013.json",
-      "proofSha256": "866f4d061bc5b43bc7fbacb7c0d3f5d2f1103d682016c68fb68c6baa4a374be2",
+      "proofSha256": "374a6b03adfc755a6a232f8bc10522dffe75c30b1b8149f7d008fe317b54fd2f",
       "recordCount": 12
     },
     {
@@ -238,7 +238,7 @@
       "localBatchId": "aic-queue-2026-10-30-014",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-014.json",
-      "proofSha256": "8b5df912f80830fd1ce640afd9b94bacd387758f7a65f2dba806bb7298eeee6e",
+      "proofSha256": "af032033d02677c019cd297eb2f03a796de076422da6770004025f6b01e17a8e",
       "recordCount": 11
     },
     {
@@ -246,7 +246,7 @@
       "localBatchId": "aic-queue-2026-10-30-015",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-015.json",
-      "proofSha256": "3e7f30d43ba91895535e209a3658899f691d7c5e906a9e54472a5bc3e14a5f25",
+      "proofSha256": "aa29e8d92b017613d361bb70627065ca00f1450143d4622488359336bb8f5c85",
       "recordCount": 11
     },
     {
@@ -254,7 +254,7 @@
       "localBatchId": "aic-queue-2026-10-30-016",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-016.json",
-      "proofSha256": "ecca7316626c27da3c0537ea88411f99dcb39a84e3562fdd8559ab833a7837ba",
+      "proofSha256": "0b9781380b7b693d39a7b580c0606c07ca3f46498faa264961cabc78ca04c823",
       "recordCount": 10
     },
     {
@@ -262,7 +262,7 @@
       "localBatchId": "aic-queue-2026-10-30-017",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-017.json",
-      "proofSha256": "bd2a95c23b964d9b9f6e01cd25eef531d64480585e49244e4c4706daaa040be5",
+      "proofSha256": "db356620186ea65f5c04cee671160d07a435c4ffcb8b2f3ec2c85f3a1a1a88a6",
       "recordCount": 9
     },
     {
@@ -270,7 +270,7 @@
       "localBatchId": "aic-queue-2026-10-30-018",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-018.json",
-      "proofSha256": "0ef95d409a91a219edbe72623b739bde82436fe627bfb5cdd908cbca8da7613a",
+      "proofSha256": "c3254598385613e3ceac1673f967f625a381dac974e827165c8e02906b947400",
       "recordCount": 8
     },
     {
@@ -278,7 +278,7 @@
       "localBatchId": "aic-queue-2026-10-30-019",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-019.json",
-      "proofSha256": "6074740c67e4eb198b1bcda6ccfef4a3f739cf0ec1cf62175ee704a78a58ff01",
+      "proofSha256": "2f925390e2eaae7133f32c9d112912d25a0588262994b79173ed00ad449b756d",
       "recordCount": 8
     },
     {
@@ -286,7 +286,7 @@
       "localBatchId": "aic-queue-2026-10-30-020",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-020.json",
-      "proofSha256": "97a55d8483ede178cfaf5681d76cfa4b98bf22bdf0582d194825041af14153ed",
+      "proofSha256": "4a337814e14bc95abca8e02ff24b93ffa23489242c22688cba1c593a06c7ac25",
       "recordCount": 8
     },
     {
@@ -294,7 +294,7 @@
       "localBatchId": "aic-queue-2026-10-30-021",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-021.json",
-      "proofSha256": "bc98a2eda1f6ec43567df24451d23ab8166b11207a3be6df598cc1596174c0dd",
+      "proofSha256": "178a76a19fbb9fff33804ce23ed8eb6d42ec0dc039a125e883bbfe1c2ee525aa",
       "recordCount": 8
     },
     {
@@ -302,7 +302,7 @@
       "localBatchId": "aic-queue-2026-10-30-022",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-022.json",
-      "proofSha256": "88271ba88da7aab165e11f3c95ca56a6a86a3afe2d49dc1bee8270201326a9a1",
+      "proofSha256": "c77398d12c82ccc48f2a0dca3fd69a99f86f62b19aacb72c28e981705426b533",
       "recordCount": 6
     },
     {
@@ -310,7 +310,7 @@
       "localBatchId": "aic-queue-2026-10-30-023",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-023.json",
-      "proofSha256": "8ccc7a7377bc17e1e103193a6f883339a713ae66d172cb6c5c84cb6c167b4162",
+      "proofSha256": "b0a42a58d79a0a978a5165860d55751f32d46c7d321c1725d882138789c06fa4",
       "recordCount": 5
     },
     {
@@ -318,7 +318,7 @@
       "localBatchId": "aic-queue-2026-10-30-024",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-024.json",
-      "proofSha256": "36c4c67f1e89320cc0ad3cf0e65554649984853be25235cd38690d8c6f3abca8",
+      "proofSha256": "879fc6433fadff0a6854c8ead109e11ca91d1400331bbfa2bd5f27067230da50",
       "recordCount": 4
     },
     {
@@ -326,7 +326,7 @@
       "localBatchId": "aic-queue-2026-10-30-025",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-025.json",
-      "proofSha256": "c735f666327573343a8a67e85c40e4b10045d3764e1918417fdef843f29c56f4",
+      "proofSha256": "da9b154cbaab9835514a8f19c5511275c64ff297b89a20475f4cc43d5fd4b65d",
       "recordCount": 4
     },
     {
@@ -334,7 +334,7 @@
       "localBatchId": "aic-queue-2026-10-30-026",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-026.json",
-      "proofSha256": "9877dfc26bb0b3e62496b2c557f113d904d48afa6925c7388e0453fffa990187",
+      "proofSha256": "39c24b7038fab1dc3af53d9fddd8b46a72ef0c9456c7b499af3d2515059080bb",
       "recordCount": 4
     },
     {
@@ -342,7 +342,7 @@
       "localBatchId": "aic-queue-2026-10-30-027",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-027.json",
-      "proofSha256": "9779d134ab52b3ee85f98dfac9974a7bd9588db95fe3bf6d966391829f2fbc57",
+      "proofSha256": "3ced7d80fe1cdc578b0e0c8f13578925720c33555fda04ecadfff4f81756400e",
       "recordCount": 4
     },
     {
@@ -350,7 +350,7 @@
       "localBatchId": "aic-queue-2026-10-30-028",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-028.json",
-      "proofSha256": "0edabbc08f477f100f3f09de4f7ac35677ce385affe13545c9cac005e66b0940",
+      "proofSha256": "d9f4ca98dd50d81cf4f818a574851b5c763acbcdb52f69fde301270cc52d0d6d",
       "recordCount": 3
     },
     {
@@ -358,7 +358,7 @@
       "localBatchId": "aic-queue-2026-10-30-029",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-029.json",
-      "proofSha256": "e37b3c420226489a5122f5d07471e40567cec50e1d642bb54e592aef28613e1c",
+      "proofSha256": "76843f9550cead322800f2a880eab4e05309890fd5cafbdcb68177afff2f94a6",
       "recordCount": 2
     },
     {
@@ -366,7 +366,7 @@
       "localBatchId": "aic-queue-2026-10-30-030",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-030.json",
-      "proofSha256": "a3db4edd4732a3b1a14886ac4cfd612be95f2ba1031abe2de2aeadd76445271d",
+      "proofSha256": "86e16513fc867d0cc60ef600afdeec5283c1bcbc2c79825f3dd73810d79cbec2",
       "recordCount": 2
     },
     {
@@ -374,7 +374,7 @@
       "localBatchId": "aic-queue-2026-10-30-031",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-031.json",
-      "proofSha256": "20bfba4eb64bad6a00ae9a9a9fdad5adbfb31f05d44b2a5094b97bfc867ebc6d",
+      "proofSha256": "5fc5073fc9b0456f085cb81f93d2e3eafba5f937911c7b13eeec5ebd5537ffbd",
       "recordCount": 1
     },
     {
@@ -382,7 +382,7 @@
       "localBatchId": "aic-queue-2026-10-30-032",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-032.json",
-      "proofSha256": "0cdd0238bb3a9ce7715f43b2fe3273b525b4e88dde97ad7afdef110ae68ca29b",
+      "proofSha256": "d042e99e1a10c6f2d7ee578c26827896dbaa69d0941fd3a2daf4eff4c08bb6e1",
       "recordCount": 1
     },
     {
@@ -390,7 +390,7 @@
       "localBatchId": "aic-queue-2026-10-30-033",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-033.json",
-      "proofSha256": "bf7bff5ff1273751d3773711c79c24f6b8ca4e1cf57af2e1bde645bafc6f0c9d",
+      "proofSha256": "bba3b26401b272fdfe22c433ab615df45433ed714ff1abc6bc6d8654527d05f2",
       "recordCount": 1
     },
     {
@@ -398,7 +398,7 @@
       "localBatchId": "aic-queue-2026-10-30-034",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-034.json",
-      "proofSha256": "4195d78e0992a9d5a703b4280fe56d8037d9ef1c937fbdf99aac4554026bb36d",
+      "proofSha256": "b8516b699a43691b3d1db67857af2fb13c14408e68aa7fada228f2c28faf2f6e",
       "recordCount": 1
     },
     {
@@ -406,7 +406,7 @@
       "localBatchId": "aic-queue-2026-10-30-035",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-035.json",
-      "proofSha256": "0eb847825c950f25a2ea287564a9293d662d897c3c857c83d610496578ad4f08",
+      "proofSha256": "be5d77aa8fb134c70c19dae164a218c05cc688628447ca86e3d1dec072e9739f",
       "recordCount": 1
     },
     {
@@ -414,7 +414,7 @@
       "localBatchId": "aic-queue-2026-10-30-036",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-036.json",
-      "proofSha256": "a559fd38ccfaa6ad70d76b1d2e9225bc239b761a42e03e042e30b0ab9a232476",
+      "proofSha256": "51c6ef2ba90803f20cb41b9952173c7fce259ba4de628eb38e87914c73655d82",
       "recordCount": 1
     },
     {
@@ -422,7 +422,7 @@
       "localBatchId": "aic-queue-2026-10-30-037",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-037.json",
-      "proofSha256": "c6e9dc3ac46d0e4bf0f4696838f2535677e4af1b6a42dc59b8f1e4e33c669f34",
+      "proofSha256": "b4e8e4de269ccce3649cccca8903e5fd743b98aaf8a109603c0e64ea9d54001b",
       "recordCount": 1
     },
     {
@@ -430,7 +430,7 @@
       "localBatchId": "aic-queue-2026-10-30-038",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-038.json",
-      "proofSha256": "a60532bd0b7982be849f62678fda6d633e2de0ed027b4c8d703e85851469a52d",
+      "proofSha256": "61efd713ff5ba29787ca592ebce51bc49bd2b9398435a3b0bbe0b59051dac419",
       "recordCount": 1
     },
     {
@@ -438,7 +438,7 @@
       "localBatchId": "aic-queue-2026-10-30-039",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-039.json",
-      "proofSha256": "83a61af75ce30224c32b942a670c3f643a125a07f1bb4e83afbf8c8fcb1ef94d",
+      "proofSha256": "a9c888835eee6c775e1e98a1f59445e04185a87e39957d26a9f255ed5187ebcb",
       "recordCount": 1
     },
     {
@@ -446,7 +446,7 @@
       "localBatchId": "aic-queue-2026-10-30-040",
       "publicationDate": "2026-10-30",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-10-30-040.json",
-      "proofSha256": "ccd82fdcf85a3f86ce6caea21f6ce78543dca3b6fe2c05424091a811cc35abac",
+      "proofSha256": "89eb4d96c942ff1a45fe131a9f9c45276bd70dc027b8e98a73b4d2fcfd241655",
       "recordCount": 1
     },
     {
@@ -454,7 +454,7 @@
       "localBatchId": "aic-queue-2026-11-09-001",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-001.json",
-      "proofSha256": "08b90bb2fa8dbe832bf481f3a8f6adaf66a1e41fe60768b6d89633abf78e5824",
+      "proofSha256": "30558c70de1594bdd5585bc0f83c2c4362c5b44fcdb3b035b5edaddec67837d1",
       "recordCount": 20
     },
     {
@@ -462,7 +462,7 @@
       "localBatchId": "aic-queue-2026-11-09-002",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-002.json",
-      "proofSha256": "02d94d7cece3190ef2e70600c17a217c496c49950a295826e5832ba765784f65",
+      "proofSha256": "544b7b4ee14badbf88c74dc21b6924ef8ba10232ceb7d67c751388a5e9553c45",
       "recordCount": 3
     },
     {
@@ -470,7 +470,7 @@
       "localBatchId": "aic-queue-2026-11-09-003",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-003.json",
-      "proofSha256": "25f22ffa750dc3f7da2d8cdcbd6a9b95b05f21f4db49a54a539f11aaa85f40b1",
+      "proofSha256": "5e3b7a8b299bf74a9e27b5b18f71fbdfc48c7785cd9c10f7e0618368b2c3a66a",
       "recordCount": 16
     },
     {
@@ -478,7 +478,7 @@
       "localBatchId": "aic-queue-2026-11-09-004",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-004.json",
-      "proofSha256": "bffe80af45dcd9e0ba8f00a23196f762b9f09f57e60a530d1d1e3e0210433ae7",
+      "proofSha256": "95866f401e89de636eb9140b7d54bce199bbfb53056ca87ccb9a2bfecdf6885c",
       "recordCount": 18
     },
     {
@@ -486,7 +486,7 @@
       "localBatchId": "aic-queue-2026-11-09-005",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-005.json",
-      "proofSha256": "63b8842a98abc424b020071a9794f7231530bdc1f2203902c656b3557febc8dc",
+      "proofSha256": "f49c70436f86f526f018ea4e5528f13382f649233e00509a4a7128669c270d6f",
       "recordCount": 11
     },
     {
@@ -494,7 +494,7 @@
       "localBatchId": "aic-queue-2026-11-09-006",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-006.json",
-      "proofSha256": "9698856f9d505b0bab890c2addbee03d460732b1189789efb18415e31418cf06",
+      "proofSha256": "7cebfd1fbc40515b740af65805cdbe4ccf19f7a7723e9521de9047049a127a44",
       "recordCount": 19
     },
     {
@@ -502,7 +502,7 @@
       "localBatchId": "aic-queue-2026-11-09-007",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-007.json",
-      "proofSha256": "2406f1668b91029db56bb5fdff176c9ff85eafdcbde74cb5b3cf2843bb8b55d4",
+      "proofSha256": "63ba3f3e2c658e274bea4ababfb0b89b51ccf1455c4fe49cbaeffa56c85671ea",
       "recordCount": 18
     },
     {
@@ -510,7 +510,7 @@
       "localBatchId": "aic-queue-2026-11-09-008",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-008.json",
-      "proofSha256": "8b4041d76abbf845a24869157ad42615bec2857ed9c233d41074a7ffc0ee38c0",
+      "proofSha256": "46ea06106ddebde71e69e1ef095d14471cac0fbf9a3fd438ad1f6e508408bb13",
       "recordCount": 18
     },
     {
@@ -518,7 +518,7 @@
       "localBatchId": "aic-queue-2026-11-09-009",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-009.json",
-      "proofSha256": "31e08c603062bd8481d5beb1a04f73fd3c019127b03b3d07a54716b7ae36d990",
+      "proofSha256": "104d59f043c78ffd14519edf58144347dab31ae6734f0e3ae740a6b22f813af3",
       "recordCount": 19
     },
     {
@@ -526,7 +526,7 @@
       "localBatchId": "aic-queue-2026-11-09-010",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-010.json",
-      "proofSha256": "37a4f0429435b78c6e117fd7f4c242db18032ae8a6598a3590b95cc29c51e4d1",
+      "proofSha256": "a853f5da2d14d1bcfdbed2a88292811dcd58368274493ef266252cacf96091be",
       "recordCount": 18
     },
     {
@@ -534,7 +534,7 @@
       "localBatchId": "aic-queue-2026-11-09-011",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-011.json",
-      "proofSha256": "3beef773b96e310129ea43b3a6b1ea0b0c33716426bfc2b6da96d0c3c4ce6ed0",
+      "proofSha256": "fc0e4a5415b3e3404ef85416b829ece55960a42b0b42ef7559273435f8669aa0",
       "recordCount": 17
     },
     {
@@ -542,7 +542,7 @@
       "localBatchId": "aic-queue-2026-11-09-012",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-012.json",
-      "proofSha256": "040c7fdf64ed3a9c391d117a142b7f755756bc3062ac0823e17763f91464ca5f",
+      "proofSha256": "4f1936774d933a64d6528448f3fb919ede22e8c3a8d6052a4b489cd575f83dc5",
       "recordCount": 5
     },
     {
@@ -550,7 +550,7 @@
       "localBatchId": "aic-queue-2026-11-09-013",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/aic/aic-queue-2026-11-09-013.json",
-      "proofSha256": "b206cfdaf8bf402500fd14da2e3de3ff2572ac62094dd19a00e3bdfb33510c7c",
+      "proofSha256": "7ad0763426a715eef4b4534a66dad10c4130a68a3267cd9967fffc905223dcd7",
       "recordCount": 2
     },
     {
@@ -558,7 +558,7 @@
       "localBatchId": "aic-reassessment-2026-11-03-001",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/aic/aic-reassessment-2026-11-03-001.json",
-      "proofSha256": "a26e44345f1d5323a3393751c83c4fadbd5654d47b8973c9dd1a2eadddb5d272",
+      "proofSha256": "b9e6d35b01a58923450c620ef0477d090ab857d31e2141fbae3936e7061a98a3",
       "recordCount": 1
     },
     {
@@ -566,7 +566,7 @@
       "localBatchId": "aic-reassessment-2026-11-03-002",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/aic/aic-reassessment-2026-11-03-002.json",
-      "proofSha256": "2d425c1d53229385265a4e99815b339acfeb2798fb919b14ff0996f450870a01",
+      "proofSha256": "4958b8b1d427665de4626eb345c2cbd5fa3c04c72af6deac36cd618c7a890b83",
       "recordCount": 2
     },
     {
@@ -574,7 +574,7 @@
       "localBatchId": "aic-reassessment-2026-11-03-003",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/aic/aic-reassessment-2026-11-03-003.json",
-      "proofSha256": "3eee32da78cd3fa873ed830f2b168d33db54ee3c0d43b7582307c3540aec3c6c",
+      "proofSha256": "699f0482b54e0793e8bdf3617fd0fe2f1de98fda0ec6e2f30dcc3709e26d3a92",
       "recordCount": 7
     },
     {
@@ -582,7 +582,7 @@
       "localBatchId": "v106-pending-independent-2026-11-11-001",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/aic/v106-pending-independent-2026-11-11-001.json",
-      "proofSha256": "357f307558c903f17fe6286c9579f5e6b637c85849fe15343c5de2ceb53687c9",
+      "proofSha256": "f2bc8841e9546d75b3ddb362a73e7a95543441fdd1a6d7e6caf2aa96e7787c42",
       "recordCount": 1
     },
     {
@@ -590,7 +590,7 @@
       "localBatchId": "v109-aic-cache-2026-11-11-001",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/aic/v109-aic-cache-2026-11-11-001.json",
-      "proofSha256": "56118cf2a590688e0b4f7ad5aadb3cd80e86c271864aca2ac057258f9dcd80a3",
+      "proofSha256": "45ffb1844a23c8fd3cd7cee12eecc39bc54d93514c25cc189faa6663bfc302bc",
       "recordCount": 5
     },
     {
@@ -598,7 +598,7 @@
       "localBatchId": "v75-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/aic/v75-visual-2026-11-10-001.json",
-      "proofSha256": "86044ed7c0cd3e4e713f89ef0ce96b289214fda878b3c232f29b06284b1c0b35",
+      "proofSha256": "3af141b6d1a9ba1c16260b20c4a3e435cec85aca8410dc7619ce58e8a896b191",
       "recordCount": 9
     },
     {
@@ -606,7 +606,7 @@
       "localBatchId": "v77-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/aic/v77-visual-2026-11-10-001.json",
-      "proofSha256": "841187056e5c57c11a3655862b995c970b3f13e5ec2c4964a72deb2646b2bfd8",
+      "proofSha256": "e9ba6b831e5b2f81bb5dec2719227a73b09ff60a613a31fb6b7bfc142cfdd7ec",
       "recordCount": 2
     },
     {
@@ -614,7 +614,7 @@
       "localBatchId": "v80-visual-2026-11-10-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/aic/v80-visual-2026-11-10-002.json",
-      "proofSha256": "ec2456d3fcc6de1148bee8a2b5e00d166863686a5543b994edb5a794688bcd37",
+      "proofSha256": "a0e61d706b230c0f7be52d71f72ca6c6f5c97b83bcea1fc7900f04833683675c",
       "recordCount": 2
     },
     {
@@ -622,7 +622,7 @@
       "localBatchId": "v83-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/aic/v83-visual-2026-11-10-001.json",
-      "proofSha256": "5786854cf6a78f596caebdff63ed4448c3c543437fb3f1d8a2449aee2ac788d9",
+      "proofSha256": "f518eee9095ef0a3a8dfdb3429332fdd6931bf31430d75fc6c378ad2ea343618",
       "recordCount": 2
     },
     {
@@ -630,7 +630,7 @@
       "localBatchId": "v84-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/aic/v84-visual-2026-11-10-001.json",
-      "proofSha256": "5e5b7e130afcdd493ebb5a868fff0ced1a2946f7bcd3e86a7b3e5f4666336ad6",
+      "proofSha256": "39561e7dd37d029434ba4420bec79858494ea7cb05614c1e56815011fff6ee9f",
       "recordCount": 1
     },
     {
@@ -638,7 +638,7 @@
       "localBatchId": "cma-2026-10-26-001",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/cma/cma-2026-10-26-001.json",
-      "proofSha256": "bb327b254dd52004970c85c0d6dc1a63d0d59c3f7e700e6b12403f90c4556540",
+      "proofSha256": "3839ff627c273b25981a8bb39e0483ae7ad1dc0ad2a6df085fa87a3e25d0a723",
       "recordCount": 51
     },
     {
@@ -646,7 +646,7 @@
       "localBatchId": "cma-2026-10-26-002",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/cma/cma-2026-10-26-002.json",
-      "proofSha256": "24e5bb774c33656416438bb5b6e05d807111fc6df1f5f4a9eaaf4a44137ecd9c",
+      "proofSha256": "3c7573dd75d974c99c259823e9f0fe3e0cc442f4db9b07cd618675ada6df860c",
       "recordCount": 80
     },
     {
@@ -654,7 +654,7 @@
       "localBatchId": "cma-2026-10-26-003",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/cma/cma-2026-10-26-003.json",
-      "proofSha256": "ca1bcca64230ff5e5697c2f72f079b0f108d2ae16c27d18a7e810b605d92f2b7",
+      "proofSha256": "5d596cb1703ff81ec17000d3c9208de994ffd0337398f0fb2baa9ae71f0406ce",
       "recordCount": 54
     },
     {
@@ -662,7 +662,7 @@
       "localBatchId": "cma-2026-10-27-005",
       "publicationDate": "2026-10-27",
       "proofPath": "/publication-proofs/cma/cma-2026-10-27-005.json",
-      "proofSha256": "0ba307bf8f3527555b37f645f671e7fd0d6da87f4291a36636d76773e216221c",
+      "proofSha256": "b9979e22e2f1ae751de874d3287a58c40263ee865bd0bfa53893228787ba122a",
       "recordCount": 8
     },
     {
@@ -670,7 +670,7 @@
       "localBatchId": "cma-2026-10-28-006",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-006.json",
-      "proofSha256": "5c670683917bcb3d21fa51e91b78b999b400bd1529c6d6f9e1ea311f9c9411d1",
+      "proofSha256": "fa23d8d6f3d853ace90bd1240794dea02d8e7f90fd979672a9fe541c2de47c88",
       "recordCount": 8
     },
     {
@@ -678,7 +678,7 @@
       "localBatchId": "cma-2026-10-28-007",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-007.json",
-      "proofSha256": "014e8d465e14b80b8c0757a69e70241abdbd167761ffc6db8803a56dde754c08",
+      "proofSha256": "f0dbb34d0549d777ee45f62a8b46e37db6fbc409c0aab8884a7cafea0632e477",
       "recordCount": 19
     },
     {
@@ -686,7 +686,7 @@
       "localBatchId": "cma-2026-10-28-008",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-008.json",
-      "proofSha256": "08b2d15c51a8139473e0997ccb610c265d21cff6cc4632e23087291e086c5812",
+      "proofSha256": "e07da8aca8fbb19b6f189e96d3edf4d5ab3489bc78ca03e9da51f774c7fb69f7",
       "recordCount": 15
     },
     {
@@ -694,7 +694,7 @@
       "localBatchId": "cma-2026-10-28-009",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-009.json",
-      "proofSha256": "d944796166581bd14a35847a3a18d4a8f7eb931567bf3db267d9d39cdac942ba",
+      "proofSha256": "7f939ed7c87f9f78beae3d71dee388ca4cd4158d2fc8fb85e2c1f6d1de0d934d",
       "recordCount": 13
     },
     {
@@ -702,7 +702,7 @@
       "localBatchId": "cma-2026-10-28-010",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-010.json",
-      "proofSha256": "d6aa9d9f42dabb5893db8fa97e57c75c17b86c883a9d7453e340db062656dac4",
+      "proofSha256": "586be52ee56fd60d8d787945c52bc3bc1d9fc0af0180798378217a761d95e45c",
       "recordCount": 14
     },
     {
@@ -710,7 +710,7 @@
       "localBatchId": "cma-2026-10-28-011",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-011.json",
-      "proofSha256": "de3f2b7076254e1ade4eb7dbaa4792fbf2c7cb49f8189e1f0a8b231efd998df0",
+      "proofSha256": "5930e5fc4eed302aa1bc9cec49f1979b682387ec4d9d9f0e044345c2de84232b",
       "recordCount": 2
     },
     {
@@ -718,7 +718,7 @@
       "localBatchId": "cma-2026-10-28-012",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-012.json",
-      "proofSha256": "8dc376d1d5a382eab1984e31c2286f4cd2219068c388f3e792803a7cfc60891c",
+      "proofSha256": "b999fd1c7477bdaf396acb378386da8efe0223a1bbdb1aa8647777aa68274a8e",
       "recordCount": 3
     },
     {
@@ -726,7 +726,7 @@
       "localBatchId": "cma-2026-10-28-013",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-013.json",
-      "proofSha256": "85456d93194a758779679154b1dd51a5c35eb339b291cb807acd108abc69dacb",
+      "proofSha256": "3a3ec9660407b9c3418253c9788df12748430f5a00c7c8c66395fb1769cc0dc5",
       "recordCount": 4
     },
     {
@@ -734,7 +734,7 @@
       "localBatchId": "cma-2026-10-28-014",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-014.json",
-      "proofSha256": "3b5b8e2dd828846ac93e339692a091b8f51b5ba591110d0803b6dffa3656ebdb",
+      "proofSha256": "3a29917add6d7f35ad54f506d2818948a86874e33effebb69223266d0b73266a",
       "recordCount": 1
     },
     {
@@ -742,7 +742,7 @@
       "localBatchId": "cma-2026-10-28-015",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-015.json",
-      "proofSha256": "f26ba0757d8003d5f8591069ccfbf5434b2ba9ebb9cd61938acf868159a7075f",
+      "proofSha256": "132eaa37cea87c7b8355ae14facbc0bd0dd2f2ca876e4bafc5aa511dddd23c5d",
       "recordCount": 12
     },
     {
@@ -750,7 +750,7 @@
       "localBatchId": "cma-2026-10-28-016",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-016.json",
-      "proofSha256": "5ccdfee3a62f1bbe6f4ae903ba74aafe0bec12d21efdd48cae82c8c54e6e1d02",
+      "proofSha256": "9f4e8be1c5b5cb90f41a8613dbc966511686dd0f4d650398e1ff0ad309aed5fc",
       "recordCount": 1
     },
     {
@@ -758,7 +758,7 @@
       "localBatchId": "cma-2026-10-28-017",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-017.json",
-      "proofSha256": "1c2948f2e4e3e5e7276b5bcbecca990dbe0d7aaf7b8347854fd6f3b7499ebe84",
+      "proofSha256": "933d1246ecb9bcd05c95b05241c9cb4a1aff7df9ca2c344a84f35f5d4ae39813",
       "recordCount": 12
     },
     {
@@ -766,7 +766,7 @@
       "localBatchId": "cma-2026-10-28-018",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-018.json",
-      "proofSha256": "80655ed17997e22edccff7ed767fe4005e9f0924e05a66cc7655b0527b2a6a46",
+      "proofSha256": "ac87af36b093af2364a81d51b36f3b730ffcee617bc5f535d97cef7ac7bc2771",
       "recordCount": 10
     },
     {
@@ -774,7 +774,7 @@
       "localBatchId": "cma-2026-10-28-019",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-019.json",
-      "proofSha256": "9bcad8a08366839b6e45fe952321539ddb0dbfe3b1ae14a8aa619d02f27081d5",
+      "proofSha256": "2a107c8f38f104b8aeac959a8c4e17f47e493752674c5cb3f06c74d5f21dcd71",
       "recordCount": 9
     },
     {
@@ -782,7 +782,7 @@
       "localBatchId": "cma-2026-10-28-020",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-020.json",
-      "proofSha256": "1a36554b71dc8ecb70870e982bd8ce34f7c4c228071837234f4dd3cc39643638",
+      "proofSha256": "43ed6985e3a8ee26b10b94852781a89ba9a12114c01773167a0c0d05bd94eadb",
       "recordCount": 19
     },
     {
@@ -790,7 +790,7 @@
       "localBatchId": "cma-2026-10-28-021",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-021.json",
-      "proofSha256": "9c6a4706185e37f004d2eff14e240925f064e20e93f24cb28a11becb7e0f52a2",
+      "proofSha256": "de5833d809abc9fcb9828aee2ad27504479821b3191a212327a464a092aada75",
       "recordCount": 14
     },
     {
@@ -798,7 +798,7 @@
       "localBatchId": "cma-2026-10-28-022",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-022.json",
-      "proofSha256": "00e5ca17b7ae32cca5f8c63352c23d3728e10bf325e186fcd2c1f0db649a164b",
+      "proofSha256": "b35c7ca816a62d6c3238ef835f3a36ff361d4c815dc559f86e958e8f3760e40b",
       "recordCount": 9
     },
     {
@@ -806,7 +806,7 @@
       "localBatchId": "cma-2026-10-28-023",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-023.json",
-      "proofSha256": "b0440ac6f549495a907945c5f57306705a02303b7dfc33b974b4fb6f671e3d91",
+      "proofSha256": "21680b9528096d660dde20f2e2f1adbac46175e477e33456469afca46bdff432",
       "recordCount": 2
     },
     {
@@ -814,7 +814,7 @@
       "localBatchId": "cma-2026-10-28-024",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-024.json",
-      "proofSha256": "a0b69565737911cd1d85c38b361f2c084e752d527d512dd1d655b27914daf924",
+      "proofSha256": "b638790f7defb7736fd6ad52950e6fcbe3ed04285a383319e526a2d7154ce55e",
       "recordCount": 2
     },
     {
@@ -822,7 +822,7 @@
       "localBatchId": "cma-2026-10-28-025",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/cma/cma-2026-10-28-025.json",
-      "proofSha256": "b923dad77c5b239aec3ed4def50998de066188c4e9f3cd4a26eb2848307e7659",
+      "proofSha256": "b2fa70f576cd0b2492eae1dbb7c4d709b19c95c32391014bedc923b2d982f71b",
       "recordCount": 1
     },
     {
@@ -830,7 +830,7 @@
       "localBatchId": "cma-2026-11-09-001",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/cma/cma-2026-11-09-001.json",
-      "proofSha256": "d9f3ddeb2fcda34325c312b1795292390f6b812369d5cc8a916609e5cdd59753",
+      "proofSha256": "91b984f75c750600885710aaa409ae136d4ba270dd772b1b9c794c089721739a",
       "recordCount": 2
     },
     {
@@ -838,7 +838,7 @@
       "localBatchId": "cma-2026-11-09-003",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/cma/cma-2026-11-09-003.json",
-      "proofSha256": "6d1e2352ac0d100bc3a66b8eecafdd7d014121bdcdffd40d44224bfe11e61cac",
+      "proofSha256": "ca90c559799f8b5a874ee5cd029bcdb9b92eeedb7279777fdd9031f53f4437d1",
       "recordCount": 3
     },
     {
@@ -846,7 +846,7 @@
       "localBatchId": "cma-2026-11-09-009",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/cma/cma-2026-11-09-009.json",
-      "proofSha256": "3f5d3a986946ff20cbcfe0a7f1cbb360438edf788347619eb778b7f5ed1cef18",
+      "proofSha256": "ce74187296737bc3cc7330db64f887e16ccc6e63f90ad841ed4888908fbffb9f",
       "recordCount": 1
     },
     {
@@ -854,7 +854,7 @@
       "localBatchId": "cma-2026-11-11-901",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/cma-2026-11-11-901.json",
-      "proofSha256": "1f7f823da3115cc87bbef568fc4e2e50dd1a3df2bd6dd7547dc64b2756a7e193",
+      "proofSha256": "aa7b8ed11b3d56645dd0e75c3090c6649718e4df4161e8b669931eba1e276bdb",
       "recordCount": 2
     },
     {
@@ -862,7 +862,7 @@
       "localBatchId": "cma-2026-11-11-902",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/cma-2026-11-11-902.json",
-      "proofSha256": "cdf968bc6ab38c19a13e31ff63ea683209e0949960195ef30e999adfa07455ea",
+      "proofSha256": "3716eabd5e3509809dfa25209a685c5aab1c3d84e8fd85671ce8297c0a6cbaea",
       "recordCount": 8
     },
     {
@@ -870,7 +870,7 @@
       "localBatchId": "review-v119-2026-11-12-001",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/cma/review-v119-2026-11-12-001.json",
-      "proofSha256": "867baf29319d2d833e0bca6c62769041f6eb345468de51cc04f99b5c53b65c1b",
+      "proofSha256": "1c185aee4b3f70855aa0464385d89b8f1bd1eb282629fa3caf2f1babe427390e",
       "recordCount": 3
     },
     {
@@ -878,7 +878,7 @@
       "localBatchId": "review-v120-2026-11-12-002",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/cma/review-v120-2026-11-12-002.json",
-      "proofSha256": "6f872708d167ad7332498ff19df599499301273600b39cf7f0837d0c15cec041",
+      "proofSha256": "e696cc7bddb4dd80dfe94fd8cec3e82fb2cbb442162d03645c162794621a3df3",
       "recordCount": 4
     },
     {
@@ -886,7 +886,7 @@
       "localBatchId": "review-v127-2026-11-12-001",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/cma/review-v127-2026-11-12-001.json",
-      "proofSha256": "c17cfde090e22bd7d5affc375c6089490dca0f793347694d05bb3dc4dc30f18a",
+      "proofSha256": "c7b9fa6dd825fa6babac29d5d8f90749045b990129dab3e0f262a37c8b03e21b",
       "recordCount": 13
     },
     {
@@ -894,7 +894,7 @@
       "localBatchId": "review-v127-2026-11-12-002",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/cma/review-v127-2026-11-12-002.json",
-      "proofSha256": "a1b990b7f38f2ccf55d02a80fb55acc7a1f4fc4e858aff8ffb3939b8e4e245cd",
+      "proofSha256": "ec71e3031ef83a95058685f9b1d4411e29a3557f6a07d090a61891875eec449c",
       "recordCount": 9
     },
     {
@@ -902,7 +902,7 @@
       "localBatchId": "review-v128-2026-11-12-002",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/cma/review-v128-2026-11-12-002.json",
-      "proofSha256": "a3129e39102105aec0448ad969297cddc717b92b0e2928837d775a1437fbfb6e",
+      "proofSha256": "468e7b66d6890b1479eb76d0c68961e4b00625813f57dec7fc935cc951669a45",
       "recordCount": 20
     },
     {
@@ -910,7 +910,7 @@
       "localBatchId": "review-v129-2026-11-12-001",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/cma/review-v129-2026-11-12-001.json",
-      "proofSha256": "92acce7f2909f59fa489b2ea95548405abdd875376f39ac4e5721266db8b803d",
+      "proofSha256": "1a3c805bec81ec0571d48b94a1439487625089fe9de6e9440862687543ea1c10",
       "recordCount": 20
     },
     {
@@ -918,7 +918,7 @@
       "localBatchId": "review-v130-2026-11-12-001",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/cma/review-v130-2026-11-12-001.json",
-      "proofSha256": "b82e9e91e500ca4e1f296b75313e625918602ac85040fcdf7e2ea4b4790f68e6",
+      "proofSha256": "23bb6fdde04a5048eb4796ad1440e86bd8356e19350c0f2afe23015d85ab6abe",
       "recordCount": 19
     },
     {
@@ -926,7 +926,7 @@
       "localBatchId": "review-v131-2026-11-12-001",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/cma/review-v131-2026-11-12-001.json",
-      "proofSha256": "8e5ce73f1ef385aa948831604880cb4b1492cd1bda2fbb01b165e1999866529b",
+      "proofSha256": "e3d732e93c128a49852707a419b632e02877d00fa9d5f39924de349b2fe057b4",
       "recordCount": 16
     },
     {
@@ -934,7 +934,7 @@
       "localBatchId": "review-v137-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/cma/review-v137-2026-11-13-001.json",
-      "proofSha256": "22b5f53b81385aa9c304bef40dfe87aef1a71e98f0040e9a5368c6a6070704f0",
+      "proofSha256": "4970dc34ca2d753ee7230e0ff6a8d1f16c07fe7735f26cf267f8b1e14239b49d",
       "recordCount": 10
     },
     {
@@ -942,7 +942,7 @@
       "localBatchId": "review-v140-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/cma/review-v140-2026-11-13-001.json",
-      "proofSha256": "81e5fc6bff344183780809f0e7a1a8a98b7e580abbc1c075be2f35cfbe5f3e61",
+      "proofSha256": "889cac3c8f98d617508b9041ecba0937ba3884723d08294bda8a564239a30434",
       "recordCount": 4
     },
     {
@@ -950,7 +950,7 @@
       "localBatchId": "review-v144-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/cma/review-v144-2026-11-13-001.json",
-      "proofSha256": "51700b095564f54c74797f133d4736871b2c59e87d522dbae62f4372c0699885",
+      "proofSha256": "4a9f06f76fab6e002e2a59de046bd01a1a9da041b3c39513c41e93f8e9aab263",
       "recordCount": 2
     },
     {
@@ -958,7 +958,7 @@
       "localBatchId": "review-v145-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/cma/review-v145-2026-11-13-001.json",
-      "proofSha256": "5d4a95363cbde9cf0c2c23bc5e0a6afb820f8069c402db509afc334422ffcfba",
+      "proofSha256": "bb7d34f2bdedeb9ef8d6b1cc570fbcba7f124b6a794226904295acc39a089359",
       "recordCount": 9
     },
     {
@@ -966,7 +966,7 @@
       "localBatchId": "review-v149-2026-11-18-001",
       "publicationDate": "2026-11-18",
       "proofPath": "/publication-proofs/cma/review-v149-2026-11-18-001.json",
-      "proofSha256": "139a9fe99ccc0b8bdffb2429232846d02dcf12ac833bdbadcdc41e6c78e6af36",
+      "proofSha256": "a2d02145b9efe9165cb3bf40696b81641c1708e6f85c73fb1d296c3598b45a8e",
       "recordCount": 2
     },
     {
@@ -974,7 +974,7 @@
       "localBatchId": "v105-local-2026-11-11-002",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/cma/v105-local-2026-11-11-002.json",
-      "proofSha256": "181e7b0e4ac5032c76cacf651201e7c5360471e3a2421dd69153cecaf4c40076",
+      "proofSha256": "2fcc142c4c9c9e3c1b2d495b96858768697b562213789a0ee686a8155c9bbd05",
       "recordCount": 1
     },
     {
@@ -982,7 +982,7 @@
       "localBatchId": "v75-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v75-visual-2026-11-10-001.json",
-      "proofSha256": "eae99f68cf9207c487678b75648a2c87ed99f14e86fa65e12cf7fef146b20730",
+      "proofSha256": "b9fbde0946d113e53f872e5905ac3cc1f9fc59ad84026a39647c717f05e79bba",
       "recordCount": 6
     },
     {
@@ -990,7 +990,7 @@
       "localBatchId": "v76-visual-2026-11-10-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v76-visual-2026-11-10-002.json",
-      "proofSha256": "26873be34aa5ac358f42d375854a13269404439879d99edadb1286eba1ba0317",
+      "proofSha256": "ab862cd76a588c3342bfed10f832a53de633e8e79bee1cd31993ab29012e345b",
       "recordCount": 1
     },
     {
@@ -998,7 +998,7 @@
       "localBatchId": "v77-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v77-visual-2026-11-10-001.json",
-      "proofSha256": "02f1a3fb06aaa6f5e213762f599a695e3b220c215e68cd59c70087ed2747b59a",
+      "proofSha256": "6e5be6415c0e77036181c1124f21cc53e245814fed4a60a4d25afe864dc3383f",
       "recordCount": 6
     },
     {
@@ -1006,7 +1006,7 @@
       "localBatchId": "v80-visual-2026-11-10-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v80-visual-2026-11-10-002.json",
-      "proofSha256": "90353f98572e6a3ffc3db3f407b515bafd6ac5edf178ff4bd8b71c98b7268ef4",
+      "proofSha256": "55da0af006e784081ed5db9a028021a8d1f431c34cdc8b1d83669b7ecf7e2487",
       "recordCount": 6
     },
     {
@@ -1014,7 +1014,7 @@
       "localBatchId": "v81-visual-2026-11-10-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v81-visual-2026-11-10-002.json",
-      "proofSha256": "2abc8894779d9fdf61bbb1fed40a35b6fa4d93d1fa7b94ffe27805e6a54af05e",
+      "proofSha256": "f48d1bcb74d402af8538fae125fc328fee31c3b75e7d3e3b17369d6e43e9d025",
       "recordCount": 3
     },
     {
@@ -1022,7 +1022,7 @@
       "localBatchId": "v82-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v82-visual-2026-11-10-001.json",
-      "proofSha256": "258a8dd272c22123c05531369029e7c4ff1ccacf38911f897a6cec24d478e7c4",
+      "proofSha256": "a0878dd81aebe59434b6ed06bdab19cfa10d22513f3dd5e5f17fe144c2483394",
       "recordCount": 4
     },
     {
@@ -1030,7 +1030,7 @@
       "localBatchId": "v83-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v83-visual-2026-11-10-001.json",
-      "proofSha256": "cafde4af507637016ac2d30edc7311924455505a9f5daac71107174c423af48f",
+      "proofSha256": "fc4d55566d6978db3e9c133f4cb1cc6f5de0095b0a0c5dd921898b4b94526fa8",
       "recordCount": 18
     },
     {
@@ -1038,7 +1038,7 @@
       "localBatchId": "v84-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v84-visual-2026-11-10-001.json",
-      "proofSha256": "049b20c1acd898f25346cd825e0854970a227b4475d85438b522d8d4ed774c54",
+      "proofSha256": "8356529cce8d364754b323623795f464cb409486ec790c235918c1f920287277",
       "recordCount": 19
     },
     {
@@ -1046,7 +1046,7 @@
       "localBatchId": "v85-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v85-visual-2026-11-10-001.json",
-      "proofSha256": "f8019e9fe5d346a244c12b5a6f303288a161f4c983e56e7b16944325498a2c17",
+      "proofSha256": "d9f3d9032abf783112417afa2e7e8565a82f016d52d955506cf9a6059bee482f",
       "recordCount": 19
     },
     {
@@ -1054,7 +1054,7 @@
       "localBatchId": "v86-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v86-visual-2026-11-10-001.json",
-      "proofSha256": "2adc2b3420b3f3bd6289b7a3d9d5c6ae1b7ed0017bc0e56497c66ffe21faa802",
+      "proofSha256": "530fabaa8f41ff9bf685191e9264321033951655dcfe7b8a83be4cee94d25b74",
       "recordCount": 11
     },
     {
@@ -1062,7 +1062,7 @@
       "localBatchId": "v87-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v87-visual-2026-11-10-001.json",
-      "proofSha256": "7175710ae4414584809aa34902f93303c19196b4ab6915de19bcbcc4ea203281",
+      "proofSha256": "4156b0c4d248803b71364873572515b5f950db9a7b34ea23053ba2872e26ae61",
       "recordCount": 8
     },
     {
@@ -1070,7 +1070,7 @@
       "localBatchId": "v88-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v88-visual-2026-11-10-001.json",
-      "proofSha256": "9a3877174b321240c0abed50b5bcdef93d9d166c4d49c148f64d635495c93958",
+      "proofSha256": "6ef7b87a5f42996322e82b874732bba4e96a71ed78efa92bdb59ffdf74ea7a9c",
       "recordCount": 8
     },
     {
@@ -1078,7 +1078,7 @@
       "localBatchId": "v89-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/cma/v89-visual-2026-11-10-001.json",
-      "proofSha256": "f39d309e4d93af95d8c8750b98d437dd4c18d3671a4117e82d2799d5b1a76cd2",
+      "proofSha256": "d714b9cfe3b4097c8c335b21d4f26ed2dbfe6a49cf2783c5b86bc11aa0545d18",
       "recordCount": 7
     },
     {
@@ -1086,7 +1086,7 @@
       "localBatchId": "met-2026-10-26-001",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/met/met-2026-10-26-001.json",
-      "proofSha256": "89e0109db67b29ba312229257e78e0f02de0331c7c103f652987e9c3aaa716e3",
+      "proofSha256": "73227518b02995a1a2356aa0809e670f1760aa7f54b3e4be858c6f81b33a067a",
       "recordCount": 37
     },
     {
@@ -1094,7 +1094,7 @@
       "localBatchId": "met-2026-10-26-002",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/met/met-2026-10-26-002.json",
-      "proofSha256": "5ea049f927b919aa43a47df1c22cdfdddc3f74fb191437d2fdf89a7d43e41866",
+      "proofSha256": "118084149e29b4ad3cc4fa60744ad21ebeaaebeabb49edd9ee0e083c6090d1bb",
       "recordCount": 58
     },
     {
@@ -1102,7 +1102,7 @@
       "localBatchId": "met-2026-10-26-003",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/met/met-2026-10-26-003.json",
-      "proofSha256": "57619c4bd976e9d58428005f05f7193a2b6180416ece16d5ec8e03d7d37bbcec",
+      "proofSha256": "1080c07cd7109118f4144086a237072eca684623b42223418a27c7e87930b709",
       "recordCount": 48
     },
     {
@@ -1110,7 +1110,7 @@
       "localBatchId": "met-2026-10-26-004",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/met/met-2026-10-26-004.json",
-      "proofSha256": "02eb29fb7162154f830fb345f9cfc115ed42aeb300204349fdf529ef4209244d",
+      "proofSha256": "da33f13e7c29dc6b832e2cdd2857e67c54ff29e8affcbd6587fb6ce7e628790b",
       "recordCount": 39
     },
     {
@@ -1118,7 +1118,7 @@
       "localBatchId": "met-2026-10-26-005",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/met/met-2026-10-26-005.json",
-      "proofSha256": "aaae463f86368a64636e859763ff2a895259c957db4955728f005abffdd0a3ad",
+      "proofSha256": "4ee826ed86d5b4a8e55f89f6175bb85c57f1902a68f3f4e957c686bc4d7f1188",
       "recordCount": 40
     },
     {
@@ -1126,7 +1126,7 @@
       "localBatchId": "met-2026-10-26-006",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/met/met-2026-10-26-006.json",
-      "proofSha256": "1b2e11f444b4a027ea0e283869cc5e20ddd502f050a275b26faced1fcdc2a942",
+      "proofSha256": "1ba3e026516120933189f312acdd4dc54b453588f054d756e8d6604076c20050",
       "recordCount": 40
     },
     {
@@ -1134,7 +1134,7 @@
       "localBatchId": "met-2026-10-26-007",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/met/met-2026-10-26-007.json",
-      "proofSha256": "999fef213557de5598a1693afbed0ff4ff72f955b07580fcb40531bf718d166b",
+      "proofSha256": "9f21b7998c89f608be27f4107bffafa1c75a54e6a1d8e74de956980cd1547f76",
       "recordCount": 10
     },
     {
@@ -1142,7 +1142,7 @@
       "localBatchId": "met-2026-10-26-008",
       "publicationDate": "2026-10-26",
       "proofPath": "/publication-proofs/met/met-2026-10-26-008.json",
-      "proofSha256": "6d827d414b0abb41cd2236d95262f11aff8d3a0655376bc84549add53f4c91bb",
+      "proofSha256": "c3d7114c620efced1913e6a7c862de6ac91a8b3647f8885800cd742cc4ef1a50",
       "recordCount": 39
     },
     {
@@ -1150,7 +1150,7 @@
       "localBatchId": "met-2026-10-26-009",
       "publicationDate": "2026-10-27",
       "proofPath": "/publication-proofs/met/met-2026-10-26-009.json",
-      "proofSha256": "3c62f1031a5dd63dcfa56cb022ee0c7967dea70787c69d108f233c0f3631ca36",
+      "proofSha256": "4410f3e8927ee17095a5644e49a1c7d3ba69038edec837a0e094b4dfb46f7f33",
       "recordCount": 57
     },
     {
@@ -1158,7 +1158,7 @@
       "localBatchId": "met-2026-11-03-001",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-001.json",
-      "proofSha256": "c23ad4f6640d500e925ebe02c0b048e35296a6eef2b2b89eae83949eb85b36a3",
+      "proofSha256": "67580ad5c0dee446441d87fe1ebabb81b7dae92c0b7c1f35e7c378935fdecd90",
       "recordCount": 6
     },
     {
@@ -1166,7 +1166,7 @@
       "localBatchId": "met-2026-11-03-002",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-002.json",
-      "proofSha256": "e50ef05686d188abdc3e14b2c90131db104a38dcdbf263dcb369aedef8277852",
+      "proofSha256": "398d643c02198ef479e147599bea6a8bc0f56f77b431e1ad0e6b8fb3fd8e723e",
       "recordCount": 14
     },
     {
@@ -1174,7 +1174,7 @@
       "localBatchId": "met-2026-11-03-003",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-003.json",
-      "proofSha256": "5774622b081334f00fcbadc48bf16645a5d4804c605b710beb10c8b5bdc2de9c",
+      "proofSha256": "94ccfaa8e89c87ceebf3691011a5e3993f3f928e2c63dc6bec32612e37a9f970",
       "recordCount": 4
     },
     {
@@ -1182,7 +1182,7 @@
       "localBatchId": "met-2026-11-03-004",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-004.json",
-      "proofSha256": "5f5147484fdddec93696024a3b84719c39a80e038a9cc1751efe60439f406147",
+      "proofSha256": "6fa299c968560179830889d57c178a4e74cfaa4f27cb9432bef765d014fe57da",
       "recordCount": 5
     },
     {
@@ -1190,7 +1190,7 @@
       "localBatchId": "met-2026-11-03-005",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-005.json",
-      "proofSha256": "f360d03000210dee91fbb4960ce995354cf9ee8e4873ca6125100587539d24ff",
+      "proofSha256": "775487d226f99c2ca8053bdad75603cca5dc17a55bded1cb0045f797421e14b3",
       "recordCount": 67
     },
     {
@@ -1198,7 +1198,7 @@
       "localBatchId": "met-2026-11-03-006",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-006.json",
-      "proofSha256": "c09751449a144083c23d6cd53bd1adec595a271f51f2c2a3b2e644aeb8190809",
+      "proofSha256": "aa0dbefb68d1ed169bea269faf05972ab18735f5d2c820a937a38bc1b51d2743",
       "recordCount": 53
     },
     {
@@ -1206,7 +1206,7 @@
       "localBatchId": "met-2026-11-03-007",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-007.json",
-      "proofSha256": "8ac16337531e4b7491132d4f4b601878a00bcc08856dfaa071dc8772fbb983bc",
+      "proofSha256": "8062b6e74a33e3323f4f1c8f57d5b7b99500b5f3fea13706b66d2a7deceadfb0",
       "recordCount": 139
     },
     {
@@ -1214,7 +1214,7 @@
       "localBatchId": "met-2026-11-03-008",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-008.json",
-      "proofSha256": "7bad86d5d0a4f6fc16fbb35c0c5cabe5a36124f7e51661bd2ceabb59bf79b878",
+      "proofSha256": "3904a9b83b330244cf49d687dcde28f926216f4169ca20a696afd89c6729f5c9",
       "recordCount": 3
     },
     {
@@ -1222,7 +1222,7 @@
       "localBatchId": "met-2026-11-03-009",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-009.json",
-      "proofSha256": "79f9d03e574bb8828d924d97421df0c84c0c4d0bbe6befb7fc73a79b366c35f0",
+      "proofSha256": "a836a983c120f0f93024a8d9331859728ac43e429d514799f4b0f94610bdecd3",
       "recordCount": 77
     },
     {
@@ -1230,7 +1230,7 @@
       "localBatchId": "met-2026-11-03-010",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/met/met-2026-11-03-010.json",
-      "proofSha256": "c12758094f8b485d91aaf75600f1e14c0e2d28a9d17aab531f0f0e540c3d5d8c",
+      "proofSha256": "b08d71f16d5c77a59f7f0fc7190cf85f0f3959fec83f361f2db320791b1aa2fe",
       "recordCount": 136
     },
     {
@@ -1238,7 +1238,7 @@
       "localBatchId": "met-2026-11-05-001",
       "publicationDate": "2026-11-05",
       "proofPath": "/publication-proofs/met/met-2026-11-05-001.json",
-      "proofSha256": "6ab9706f4e6c20d83b70afcae835c6e5ea0b2c185e926c3d7d1fff49fb2cd206",
+      "proofSha256": "dfd2ee56dc012615b8644f0c3e922c4e21d9e980d037bc86ed3cf5f6f199d339",
       "recordCount": 9
     },
     {
@@ -1246,7 +1246,7 @@
       "localBatchId": "met-2026-11-05-120",
       "publicationDate": "2026-11-05",
       "proofPath": "/publication-proofs/met/met-2026-11-05-120.json",
-      "proofSha256": "aeb484056240bd9a84478851553d1ec9b735bee67fa76c28347cdfc410721391",
+      "proofSha256": "b29bf4fb426b5e14c81ce6b8abfb3bc981a30709fd38e303385804eab4a0e645",
       "recordCount": 130
     },
     {
@@ -1254,7 +1254,7 @@
       "localBatchId": "met-2026-11-05-901",
       "publicationDate": "2026-11-05",
       "proofPath": "/publication-proofs/met/met-2026-11-05-901.json",
-      "proofSha256": "7fef6d06bd0d173f16e181fa77d4a464865ae6b3b18a1c1bc9f35cbbe167418a",
+      "proofSha256": "3221aacf3dfadf0a727bcae247b5ab918686bc7edf19fd96bfe9cbada3e11b52",
       "recordCount": 14
     },
     {
@@ -1262,7 +1262,7 @@
       "localBatchId": "met-2026-11-05-902",
       "publicationDate": "2026-11-05",
       "proofPath": "/publication-proofs/met/met-2026-11-05-902.json",
-      "proofSha256": "881c8f8aadfa454891fabea9527b050a9f3fe26e9ce526b1125e8167b420da12",
+      "proofSha256": "1d043f1d74bce940adfacc9729c9372d79e83e1ee3951ee87be0ae9ce13c8680",
       "recordCount": 39
     },
     {
@@ -1270,7 +1270,7 @@
       "localBatchId": "met-2026-11-05-903",
       "publicationDate": "2026-11-05",
       "proofPath": "/publication-proofs/met/met-2026-11-05-903.json",
-      "proofSha256": "f8670010292df7a1ffbad9d1c37c07ec4467a681aa4edaf8aadbf6df02a7759e",
+      "proofSha256": "0cce165c0268e6313da0e9d5eb315fd1c567085b3f61fa1dc6c1076dd49bf75e",
       "recordCount": 7
     },
     {
@@ -1278,7 +1278,7 @@
       "localBatchId": "met-2026-11-09-002",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/met/met-2026-11-09-002.json",
-      "proofSha256": "ccb6ba67d5bdcd26494a4aab0d389a2d0e600c0cfe0f495a0c3bc070d2a4db42",
+      "proofSha256": "ea566b390fa60d4c9239b5b7e706c3d8481073bce7ec42e969da9a3aba78a660",
       "recordCount": 7
     },
     {
@@ -1286,7 +1286,7 @@
       "localBatchId": "met-2026-11-09-004",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/met/met-2026-11-09-004.json",
-      "proofSha256": "220df0910fa3a4576f14598b48804c5de4c6e28cc87899d6114b3468fab100ee",
+      "proofSha256": "d75308d9d9d7f53d99ec9c90ff596a6e8e58455815bda59287609dfe3a44e210",
       "recordCount": 35
     },
     {
@@ -1294,7 +1294,7 @@
       "localBatchId": "met-2026-11-09-014",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/met/met-2026-11-09-014.json",
-      "proofSha256": "5c44dd73ae779a8f6395c652eb73d64e1dd0dbd4f3a5f90b1c9dbd9374516552",
+      "proofSha256": "b797ef4d85c89c1fe4cf3502a09b04c6c4c53631823b59a670297f8abcc87563",
       "recordCount": 23
     },
     {
@@ -1302,7 +1302,7 @@
       "localBatchId": "met-2026-11-09-015",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/met/met-2026-11-09-015.json",
-      "proofSha256": "476f32ade401c71cf766ebbfc168dfad95f8a40ba9894eb2bed60cec3a6cb89d",
+      "proofSha256": "64fc77cd90267c397e6a0255ee0db28a7e267692dc16943f534d9c57f9b9a550",
       "recordCount": 280
     },
     {
@@ -1310,7 +1310,7 @@
       "localBatchId": "met-2026-11-10-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/met-2026-11-10-002.json",
-      "proofSha256": "7df9da587f53e939de32f62cb9a24c2fa216a1b9cef6bc64d81c1fdea984d9a4",
+      "proofSha256": "8525bea7bb47649ff02c0fc0d4b96129e6b87285f6b724b7c6f163efc2eb94dc",
       "recordCount": 4
     },
     {
@@ -1318,7 +1318,7 @@
       "localBatchId": "met-2026-11-10-003",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/met-2026-11-10-003.json",
-      "proofSha256": "f8ff88e9e3e3d7f14a9a273acbd798d1d3a1fbc5b87ea89ee3caceb21d170380",
+      "proofSha256": "eebd028bb9740e7b3206be979b8e4450c53da0c87a7f318cdade6f2919bb65be",
       "recordCount": 10
     },
     {
@@ -1326,7 +1326,7 @@
       "localBatchId": "met-2026-11-10-004",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/met-2026-11-10-004.json",
-      "proofSha256": "0504581275a0e76e50d23ae0d1cefc43dde623be3ae0351a217ff93ba72eb1ec",
+      "proofSha256": "674beabb6c68c2c3ce3b802e545e8c64922fa8e3bfde25a1ed568e3d8f3dfe52",
       "recordCount": 28
     },
     {
@@ -1334,7 +1334,7 @@
       "localBatchId": "met-2026-11-11-004",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-004.json",
-      "proofSha256": "7cf6c1bf56a2ad6f2483f69a49c0fa661443d70719debe82c7f21ce82d3683ed",
+      "proofSha256": "f97bddac3a6e040bcba5b3d38fc0aa028fb148d8c5030b8ada2a5999eab16ee8",
       "recordCount": 4
     },
     {
@@ -1342,7 +1342,7 @@
       "localBatchId": "met-2026-11-11-006",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-006.json",
-      "proofSha256": "54bf53bc78e7ae1bbcbb7672abce3c58fc0244bf8e9c15d81b99cc8e6f14c6a1",
+      "proofSha256": "e387d6aa289f58b83c0d424e2c5e9b2c87232bda608f915ade5531cfb69e0dba",
       "recordCount": 6
     },
     {
@@ -1350,7 +1350,7 @@
       "localBatchId": "met-2026-11-11-007",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-007.json",
-      "proofSha256": "c9ed0c6bcc7a61b8d5b372d1d49bf5d14be072b80f1f21c325e49b5cf4e0ba12",
+      "proofSha256": "c151c7a2c6cb03f28d0d86b2f9d45cbcb077a8def5247fd585ef4df172928596",
       "recordCount": 11
     },
     {
@@ -1358,7 +1358,7 @@
       "localBatchId": "met-2026-11-11-009",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-009.json",
-      "proofSha256": "29ae008d7eae8d12e6b5186de8cdec829fb071344f95a2c997c9e5e8d82613ba",
+      "proofSha256": "56bfe57867cf61e18788ecf322d347f8142770aca8f6e46710019b19e0f3da1f",
       "recordCount": 18
     },
     {
@@ -1366,7 +1366,7 @@
       "localBatchId": "met-2026-11-11-010",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-010.json",
-      "proofSha256": "b4d0894d2f10976d84107ab4027a4f668fb54f318f00e54c6fbcfaea77b51554",
+      "proofSha256": "44e46654a4a0c7298b18ca101368dedc6e99ebdbc6b8ee8e73feceb0f93fd60a",
       "recordCount": 17
     },
     {
@@ -1374,7 +1374,7 @@
       "localBatchId": "met-2026-11-11-011",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-011.json",
-      "proofSha256": "28e75bdf6408213773cc38a608afc16e3d4c84b821e459d0bbc6d141afeb377f",
+      "proofSha256": "2c9952c3ede489889b9f8fb9cc2634c551eb7110c90d816a6154d90253cc94ff",
       "recordCount": 20
     },
     {
@@ -1382,7 +1382,7 @@
       "localBatchId": "met-2026-11-11-012",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-012.json",
-      "proofSha256": "01be7ff745da298bbb4021c9249965c26adbbc2c7ac94833ab6ba2204179138c",
+      "proofSha256": "f1bf134a55dc198d786ce3fe1fb38070ec309e83b2de29b1127c13e409b1b19f",
       "recordCount": 20
     },
     {
@@ -1390,7 +1390,7 @@
       "localBatchId": "met-2026-11-11-013",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-013.json",
-      "proofSha256": "9841d267c3e274c1d7944a880d587a2d21c7acb1b748610eeb336a64188e3046",
+      "proofSha256": "9b5b439ba07a5ec11d9659144aafebd06e385fbdeb8bbae91de41aa444e52d2e",
       "recordCount": 19
     },
     {
@@ -1398,7 +1398,7 @@
       "localBatchId": "met-2026-11-11-015",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-015.json",
-      "proofSha256": "81c48400fb3cd3bfa803c0d8eb8b10bb8c37911943310eb4195eacf32137dd79",
+      "proofSha256": "4569f5d68454d8746d10ab2d24d91133d0ed66373ec28e9953e4876b00563992",
       "recordCount": 17
     },
     {
@@ -1406,7 +1406,7 @@
       "localBatchId": "met-2026-11-11-017",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-017.json",
-      "proofSha256": "a2fe3c8bf20e634a3360206991a9008a7b545b26b89993bcf1e58178ff3ab8fb",
+      "proofSha256": "99cb5c8244f5b181b271bcc74d4e67e0e437fab7042813223e859bd92c551603",
       "recordCount": 17
     },
     {
@@ -1414,7 +1414,7 @@
       "localBatchId": "met-2026-11-11-018",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-018.json",
-      "proofSha256": "6623e96895a30bdefd59dcbe17aed1e961ff28da923c461e91eabb9dc8efdda4",
+      "proofSha256": "50f554566e873d305db1ba22ff32d0b7a9c5729c62aae88a2f7383c371f4b9a4",
       "recordCount": 1
     },
     {
@@ -1422,7 +1422,7 @@
       "localBatchId": "met-2026-11-11-019",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-019.json",
-      "proofSha256": "8cb52dd2bb7be879ee1e12c8be22ae978b64ce367d3c83b39d4d320d7d2c00ab",
+      "proofSha256": "afb2656779553d495986403a43e73a6e576fa104bcdb01544b909b51a74f90e0",
       "recordCount": 16
     },
     {
@@ -1430,7 +1430,7 @@
       "localBatchId": "met-2026-11-11-022",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-022.json",
-      "proofSha256": "39a22efb9f8e18664da8671e0150404f40a55432739198dd8d04c817c14ee5b1",
+      "proofSha256": "74e0c2a4df82b68e596bc983caa4bc2076ceccf7b38a810b63646d6de30795af",
       "recordCount": 17
     },
     {
@@ -1438,7 +1438,7 @@
       "localBatchId": "met-2026-11-11-023",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-023.json",
-      "proofSha256": "b0b804a9a497415edf10834a15fe159033246621324a6743bf20b54e2bcd20b3",
+      "proofSha256": "7f077731dfaba43032d415740b1b02b4c0bfe50e6d266461a0c81d4634030edd",
       "recordCount": 15
     },
     {
@@ -1446,7 +1446,7 @@
       "localBatchId": "met-2026-11-11-024",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-024.json",
-      "proofSha256": "7bc0a11881ff32c10ecf61c4ac0e1b675f68e0aa9af078f5bb3655ccb6ffbdea",
+      "proofSha256": "8d93fa19b04c11b0b9b9bce43d7f2aaa67dde6d214fcc1da90e3ffc3ce784c7b",
       "recordCount": 17
     },
     {
@@ -1454,7 +1454,7 @@
       "localBatchId": "met-2026-11-11-025",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-025.json",
-      "proofSha256": "738b57288be634591e7a56f05d7211f4c613cba0231dd19bb37bb4dfe3076916",
+      "proofSha256": "aa29cd2d54be64eaafcfa493258b571c61c8977c2e90d28d0f6b0aa63a9ce118",
       "recordCount": 14
     },
     {
@@ -1462,7 +1462,7 @@
       "localBatchId": "met-2026-11-11-026",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-026.json",
-      "proofSha256": "5a54e5d9670cf5fdbd0afd6adce2d4b3d5803f4d4e11c2e21cd879f6daef0365",
+      "proofSha256": "c68f61fb5f8cf26ec0ae801191627a2ef28e7a37811ae020a803f0d2a3307bc2",
       "recordCount": 11
     },
     {
@@ -1470,7 +1470,7 @@
       "localBatchId": "met-2026-11-11-027",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-027.json",
-      "proofSha256": "080fa2b5cf7cb520f7b2e1e815c4b820db3254aee35c9000fb3beb4ebaf0ffdb",
+      "proofSha256": "f3dbd2e33fc5f551681a8d92ef1f1077db1e737298d16d5e594edfe2e1f59519",
       "recordCount": 10
     },
     {
@@ -1478,7 +1478,7 @@
       "localBatchId": "met-2026-11-11-028",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-028.json",
-      "proofSha256": "6e6ba07a9e8096f29eb764d709bc018d6525c047c933e3dae5a4d0905c9e6a9d",
+      "proofSha256": "e32ae3e575cd5ec5aa433bef45c80f1c7f5768912d55cd5a19a2e6afa134ea25",
       "recordCount": 77
     },
     {
@@ -1486,7 +1486,7 @@
       "localBatchId": "met-2026-11-11-029",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-029.json",
-      "proofSha256": "e8c24df20fe62d005e7fdfe69610053db314b7e219469054044de367fad8c590",
+      "proofSha256": "580bbccf36a9de258e5965891669a905aa02e89eac827895f8fe3105367fff3f",
       "recordCount": 86
     },
     {
@@ -1494,7 +1494,7 @@
       "localBatchId": "met-2026-11-11-030",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-2026-11-11-030.json",
-      "proofSha256": "eea7e530d640208fdb5a476dc619b897d5e5a64d5b22f707431497380ae293c1",
+      "proofSha256": "ed37f8ca112158e49c03b064cd0d7807047a2356693c1efe2fdb5647a315c660",
       "recordCount": 3
     },
     {
@@ -1502,7 +1502,7 @@
       "localBatchId": "met-modern-2026-11-05-001",
       "publicationDate": "2026-11-05",
       "proofPath": "/publication-proofs/met/met-modern-2026-11-05-001.json",
-      "proofSha256": "7739a08a53da6af16bc838145e34713735585f08b2ca6922a535aa4a29bad6d3",
+      "proofSha256": "cdf61df214d7c963c346faeb696edff341fb7204e99e0d93544cf23c9a9921a5",
       "recordCount": 1
     },
     {
@@ -1510,7 +1510,7 @@
       "localBatchId": "met-period-v3-2026-11-11-001",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/met-period-v3-2026-11-11-001.json",
-      "proofSha256": "3ae3219d7cbf71825fdd4949d927f9140b5f346d782904b723458d3b31849995",
+      "proofSha256": "11cbe9ac63b658f8d7c908a18d97e3da1e76c93afb6a937d16432c8b2cf202e2",
       "recordCount": 14
     },
     {
@@ -1518,7 +1518,7 @@
       "localBatchId": "review-v119-2026-11-12-001",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/met/review-v119-2026-11-12-001.json",
-      "proofSha256": "589387c7f7f1ef41fb5ace1949e6a95e4687787d7b3450bc5875c007a1cf25db",
+      "proofSha256": "46e7ad8f073bcf6290f1e715272db7b359b27645ba62fc059e00dc75b9bcf5c2",
       "recordCount": 3
     },
     {
@@ -1526,7 +1526,7 @@
       "localBatchId": "review-v120-2026-11-12-002",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/met/review-v120-2026-11-12-002.json",
-      "proofSha256": "da0c9060d73fde630670682aa24876c25927b0e1b036fb8c0229d01321252f6c",
+      "proofSha256": "fc3c90047856aa314d0e9fad6dec66944a716b480bbbc65a7fd8da41ad6b6c05",
       "recordCount": 5
     },
     {
@@ -1534,7 +1534,7 @@
       "localBatchId": "review-v127-2026-11-12-002",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/met/review-v127-2026-11-12-002.json",
-      "proofSha256": "3327c57c61e18c133e8b9d499ab47467d143e83c86ee624d5f8bdfcf4f665aab",
+      "proofSha256": "0c6ecf13dae11a0804eb1ec6f8921c31679ebf09573edabafe8ad9ecc887fd7a",
       "recordCount": 4
     },
     {
@@ -1542,7 +1542,7 @@
       "localBatchId": "review-v133-2026-11-12-001",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/met/review-v133-2026-11-12-001.json",
-      "proofSha256": "029225dd50c711cb27e2d6dbd1636990c86a6b81d7cb3287153e5ac6d1783de6",
+      "proofSha256": "409efffd48def739f55913cba53c0a154fcf03d770822a4287e158922ba444b9",
       "recordCount": 8
     },
     {
@@ -1550,7 +1550,7 @@
       "localBatchId": "review-v135-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/met/review-v135-2026-11-13-001.json",
-      "proofSha256": "62d02f9a98393c500a66df4c6d1f19d949a32fb1d03b299b529175f0d522141a",
+      "proofSha256": "306ab3d9f30c8c4480f557341cc73d3b8768afa5f367c0d7d8f36c2a0da95684",
       "recordCount": 10
     },
     {
@@ -1558,7 +1558,7 @@
       "localBatchId": "review-v141-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/met/review-v141-2026-11-13-001.json",
-      "proofSha256": "1e0384e14a7036115457a5c74fb2349bbfb012fa7563a7ec247852016af2c95a",
+      "proofSha256": "319c0c206fcf14b73335a7026c614e5b3f29423fa05bc8793faded2e6e77b629",
       "recordCount": 2
     },
     {
@@ -1566,7 +1566,7 @@
       "localBatchId": "review-v147-2026-11-17-001",
       "publicationDate": "2026-11-17",
       "proofPath": "/publication-proofs/met/review-v147-2026-11-17-001.json",
-      "proofSha256": "d4e9f6ba6efa8ea182ca10027e9e10a6c8357d8b4ce2b11309e226c9e4833dad",
+      "proofSha256": "b21a08168318cf9e111dacb6ebfec390c368c369a4f230dfddbb6fe281ccc996",
       "recordCount": 1
     },
     {
@@ -1574,7 +1574,7 @@
       "localBatchId": "review-v148-2026-11-18-001",
       "publicationDate": "2026-11-18",
       "proofPath": "/publication-proofs/met/review-v148-2026-11-18-001.json",
-      "proofSha256": "14f848e15c57e1972cea1583c0c5a3e60da8e6588d5a1409e6d97edc2a6c279e",
+      "proofSha256": "554a9db9629fb851ac55fb1aaf62d979b33e40e8226bb37b0c280074e90359d5",
       "recordCount": 4
     },
     {
@@ -1582,7 +1582,7 @@
       "localBatchId": "review-v149-2026-11-18-002",
       "publicationDate": "2026-11-18",
       "proofPath": "/publication-proofs/met/review-v149-2026-11-18-002.json",
-      "proofSha256": "66436d8afffb4bab56533965c93950e3a859570822cdb7c908d397acf9ca85b0",
+      "proofSha256": "6a95354343a642b8a5e036d03a24ec7c48cc7de9105eedd206fefc2dfd4d6270",
       "recordCount": 1
     },
     {
@@ -1590,7 +1590,7 @@
       "localBatchId": "v105-met-2026-11-11-001",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/met/v105-met-2026-11-11-001.json",
-      "proofSha256": "3e9f5250de6a5b4d488c90e3969030cdecc3ab786716e093094041b9ae1b2e3f",
+      "proofSha256": "d551e0106867a3365330f33a5de5b70bb6dbdbeb9e2780a260ce165b9c4211b6",
       "recordCount": 18
     },
     {
@@ -1598,7 +1598,7 @@
       "localBatchId": "v75-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/v75-visual-2026-11-10-001.json",
-      "proofSha256": "9e0a25f8064ba503cdc98f5adbee7d7db1a4b2728435a5b099a4c9e1d67ce0cc",
+      "proofSha256": "e040b1debb67df364ea0aa8719a412b614a9c9b7c9428c67db628f6a40b1cee8",
       "recordCount": 1
     },
     {
@@ -1606,7 +1606,7 @@
       "localBatchId": "v77-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/v77-visual-2026-11-10-001.json",
-      "proofSha256": "ea4c2ea0d00fbcb6c8a19b9c39f50c5eb5de437796ce4b3a7a3d55b94725d61a",
+      "proofSha256": "51c7ac5091084b92e59b02672fbdc94e8ff660aa62be6643dd6b65f665dc55a3",
       "recordCount": 12
     },
     {
@@ -1614,7 +1614,7 @@
       "localBatchId": "v80-visual-2026-11-10-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/v80-visual-2026-11-10-002.json",
-      "proofSha256": "cb1aef0f2c0079248d4f341092ec8940fc6800e468b1cbbae27b00f2672c548d",
+      "proofSha256": "59a545db027dce30c69fc531713bad462474a88561118d3d8e1acc132cb8eb19",
       "recordCount": 11
     },
     {
@@ -1622,7 +1622,7 @@
       "localBatchId": "v81-visual-2026-11-10-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/v81-visual-2026-11-10-002.json",
-      "proofSha256": "3faea609d555dcc603328c703e0a4a3093b5102a9d8d7c6d27343c9363fffb0d",
+      "proofSha256": "55bfc36f993f12c38aa60ecf9dc68206406cf3a807abe0ffc65d087532f01e70",
       "recordCount": 3
     },
     {
@@ -1630,7 +1630,7 @@
       "localBatchId": "v82-visual-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/v82-visual-2026-11-10-001.json",
-      "proofSha256": "4a05f2b83071686e66b348b9708f87dbe37f5f36dd1a4fdcdabfa0f3d6a90a01",
+      "proofSha256": "a24dc8c57633bd28761a87bd67bdbb3dc534455d7fa8281b237e6b8fd63b064c",
       "recordCount": 16
     },
     {
@@ -1638,7 +1638,7 @@
       "localBatchId": "v90-met-2026-11-10-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/met/v90-met-2026-11-10-001.json",
-      "proofSha256": "4f5f102499064338655c0b5185987ef61891796cd61f4bc3154c12050110748d",
+      "proofSha256": "02b2a8b31b0fe3630444d6cda4790f4e39af60f53742b5dbac6e39e9ee6f5b49",
       "recordCount": 2
     },
     {
@@ -1646,7 +1646,7 @@
       "localBatchId": "mia-2026-10-28-001",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-001.json",
-      "proofSha256": "a10c18251cf9c99c98e8923e23d55ccafc65c426d13f3d081992703ecc392623",
+      "proofSha256": "ce9ac05949d2cc53871861634ad22fcdb0cda6aa8704e248ed348d5842d599e0",
       "recordCount": 31
     },
     {
@@ -1654,7 +1654,7 @@
       "localBatchId": "mia-2026-10-28-002",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-002.json",
-      "proofSha256": "ec2f8040197604c7b44946f9b0bee447428fa0e67e866c309b0a677cc24dec72",
+      "proofSha256": "ac6e030cdcb3efc3e93eb4211373a0baf30046184c2f9a072ce8e6153fd5134b",
       "recordCount": 50
     },
     {
@@ -1662,7 +1662,7 @@
       "localBatchId": "mia-2026-10-28-003",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-003.json",
-      "proofSha256": "f85c5b9178d4a1e1bf0d1ad00041ef1027ef3102914aa5fe42489393afae5988",
+      "proofSha256": "3a64abcee6dca8b78ee7e88e854a578b74a167abc1823507ac359e0eb08b4785",
       "recordCount": 34
     },
     {
@@ -1670,7 +1670,7 @@
       "localBatchId": "mia-2026-10-28-004",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-004.json",
-      "proofSha256": "dcebca3fbb69d5ecf929cbdc7c366330900ae188f8a41044de13013634e49d9d",
+      "proofSha256": "95cb12c295ce99add8e44989ad36acfda12ef53e136ac2566fdabdba092a96f0",
       "recordCount": 11
     },
     {
@@ -1678,7 +1678,7 @@
       "localBatchId": "mia-2026-10-28-005",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-005.json",
-      "proofSha256": "d75c6848b488d011d85227a50264a463683749b8f01a55dbbbff1c9a5c48ac77",
+      "proofSha256": "d178630eccb7ebf3e79b5e94b2d02bd7aba26e625cf9d728678a0d8a7a6c9445",
       "recordCount": 139
     },
     {
@@ -1686,7 +1686,7 @@
       "localBatchId": "mia-2026-10-28-006",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-006.json",
-      "proofSha256": "2e3e7aa4599ad7661030cba2151b1e097e2f5cc1e03409939118d2a090ef0efb",
+      "proofSha256": "24221d8616a2cbca8c92fc5f7aed7ec50e201019d774f932832d6c181afb3817",
       "recordCount": 39
     },
     {
@@ -1694,7 +1694,7 @@
       "localBatchId": "mia-2026-10-28-007",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-007.json",
-      "proofSha256": "20aa13d19c7db88d32834b0058c133607fc439b0b491fb2832f0a221791d87c8",
+      "proofSha256": "de6f978a1876aabfab5ed1ba9e55ff604028b3273ff4b98bc6f5bf05f69e1313",
       "recordCount": 15
     },
     {
@@ -1702,7 +1702,7 @@
       "localBatchId": "mia-2026-10-28-008",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-008.json",
-      "proofSha256": "5b7253e3de5dec8c14cb97dea163a851d5966099303521f26f3cb696af3b1fbb",
+      "proofSha256": "c69ec96aab464954cd2e4b947dc6aebeea8d151f13fbbc98b57fb7a1fdecaf60",
       "recordCount": 6
     },
     {
@@ -1710,7 +1710,7 @@
       "localBatchId": "mia-2026-10-28-009",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/mia/mia-2026-10-28-009.json",
-      "proofSha256": "7b4b4504d835606f326c3b42a6bcd1bd5c32811ca0a5496eee29ea8731425865",
+      "proofSha256": "92fecf33a555baa00ad089c919c8f261aeb0659905d3fc7fcc131cff5727e8ae",
       "recordCount": 16
     },
     {
@@ -1718,7 +1718,7 @@
       "localBatchId": "mia-2026-11-06-002",
       "publicationDate": "2026-11-06",
       "proofPath": "/publication-proofs/mia/mia-2026-11-06-002.json",
-      "proofSha256": "fbf5829c8f74ea1ebd03ac35eba643419e7aec9acae42acfa41181522ce175e9",
+      "proofSha256": "0aaa097fe631bb53c83b16092bb2248f3421d7ec28e2d2b9e19dd936c681bce5",
       "recordCount": 119
     },
     {
@@ -1726,7 +1726,7 @@
       "localBatchId": "mia-2026-11-06-003",
       "publicationDate": "2026-11-06",
       "proofPath": "/publication-proofs/mia/mia-2026-11-06-003.json",
-      "proofSha256": "eda5e22cc74e2aec222dc02c122c9cf1896084a133885762522f4ad08d8aeb60",
+      "proofSha256": "bbab61d628ec7757bec8c4184e157e1da5ca881f008bcde7180a7107176f88f4",
       "recordCount": 137
     },
     {
@@ -1734,7 +1734,7 @@
       "localBatchId": "mia-2026-11-06-004",
       "publicationDate": "2026-11-06",
       "proofPath": "/publication-proofs/mia/mia-2026-11-06-004.json",
-      "proofSha256": "5799c63c4008e4005dbe8edd6462b06481b7dbec4813395d7a8c73da76d4c310",
+      "proofSha256": "86673a20b8cfedd7366938758bfffed9888edb332ea09e08b812636bd197df98",
       "recordCount": 127
     },
     {
@@ -1742,7 +1742,7 @@
       "localBatchId": "mia-2026-11-06-005",
       "publicationDate": "2026-11-06",
       "proofPath": "/publication-proofs/mia/mia-2026-11-06-005.json",
-      "proofSha256": "949c12c1ae14b185c3178e38a1fb112f2de3cbe627f4cced40329c75afc0dac2",
+      "proofSha256": "a269c503fc6b9064d0ee7c0532f62fe6b2b72ca60ef96bf10b0183e313ca0823",
       "recordCount": 36
     },
     {
@@ -1750,15 +1750,39 @@
       "localBatchId": "mia-2026-11-09-001",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/mia/mia-2026-11-09-001.json",
-      "proofSha256": "15bbc6c3ab926667979ddf14b16e14a7652bc01f2681ced889c505a26607b895",
+      "proofSha256": "b079bbfe105e2373b91513f969aee873243d156e8b03b4a88a533fdb397f19d7",
       "recordCount": 14
+    },
+    {
+      "provider": "mia",
+      "localBatchId": "mia-2026-11-27-001",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/mia/mia-2026-11-27-001.json",
+      "proofSha256": "33c0c2e54995ca640c8af85ca538be34bb4ef6841b3f809d85778a20008c790d",
+      "recordCount": 3
+    },
+    {
+      "provider": "mia",
+      "localBatchId": "mia-2026-11-27-002",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/mia/mia-2026-11-27-002.json",
+      "proofSha256": "456e3f972c3b05a19bbab984e6a45e058c7fb8d5936c43a7adffffea094cfb1d",
+      "recordCount": 4
+    },
+    {
+      "provider": "mia",
+      "localBatchId": "mia-2026-11-27-003",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/mia/mia-2026-11-27-003.json",
+      "proofSha256": "d842d6c7e40732955b40b6f72b73297e8d9c019c6a59e3091e6d2197e2fedc43",
+      "recordCount": 11
     },
     {
       "provider": "mia",
       "localBatchId": "mia-reconcile-2026-11-11-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/mia/mia-reconcile-2026-11-11-001.json",
-      "proofSha256": "18916ecdbd4cefa18252f0bbba9a5c84a0a2a42637627298a77d3b926def0b3d",
+      "proofSha256": "8ce24589f912254ff83537da72803a724ce56b70184aa75d78f8caa38a5d2860",
       "recordCount": 137
     },
     {
@@ -1766,7 +1790,7 @@
       "localBatchId": "mia-reconcile-2026-11-11-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/mia/mia-reconcile-2026-11-11-002.json",
-      "proofSha256": "56704923de5740539252f22cb7138362e0a90ab906731593ceaa47e49831699c",
+      "proofSha256": "65da238f3b8a7c06e868034e9235a4adefd0a38e5e47c5abad2764b6ee0770ef",
       "recordCount": 51
     },
     {
@@ -1774,7 +1798,7 @@
       "localBatchId": "mia-reconcile-2026-11-11-003",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/mia/mia-reconcile-2026-11-11-003.json",
-      "proofSha256": "a084cf24e030e1019f21f862a6b536f0c089cc558f8f4f165b6064b4c04467cf",
+      "proofSha256": "75dd0f0f7119e1d1c885c9cd1a601279a5934cfccaf4ef274e3480dbd908c3e0",
       "recordCount": 29
     },
     {
@@ -1782,7 +1806,7 @@
       "localBatchId": "mia-reconcile-2026-11-11-004",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/mia/mia-reconcile-2026-11-11-004.json",
-      "proofSha256": "fe143428e9218552a95fbd353f4b99c7dfaf797617288e00862cc9d4c7e990b8",
+      "proofSha256": "d8b172fefd893fc2060d9423b41706839fd6ee3f4d69ce6b3919075f617e5ad0",
       "recordCount": 90
     },
     {
@@ -1790,7 +1814,7 @@
       "localBatchId": "mia-reconcile-2026-11-11-005",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/mia/mia-reconcile-2026-11-11-005.json",
-      "proofSha256": "94c0cdcc2f84b9b4253c95422af866b853f5f5bf75dbf312b5d2f83dac2956f9",
+      "proofSha256": "6f2666231b978f6955316fffbd2a1a3d40897f5407d5de06f446ae77c4697f76",
       "recordCount": 1
     },
     {
@@ -1798,7 +1822,7 @@
       "localBatchId": "review-v120-2026-11-12-003",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/mia/review-v120-2026-11-12-003.json",
-      "proofSha256": "89345c3fbb261cae45057c2010a73b1d4bab1109ee34cd7f6f6c7b3e9d433a92",
+      "proofSha256": "5c97ecaee2b23c5e8c411b825f6be737277bc1dfa97223a94893aa9b162d6d0f",
       "recordCount": 1
     },
     {
@@ -1806,7 +1830,7 @@
       "localBatchId": "review-v139-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/mia/review-v139-2026-11-13-001.json",
-      "proofSha256": "d17cc615d510010e99156c58d5d1cd93faba2b6af2ca3fef0fa14129224cdab9",
+      "proofSha256": "724e715fa8ec6ca82f2ad145a516323ddd2ced4eb6568770f63048f55df5b46a",
       "recordCount": 2
     },
     {
@@ -1814,7 +1838,7 @@
       "localBatchId": "v105-local-2026-11-11-002",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/mia/v105-local-2026-11-11-002.json",
-      "proofSha256": "0a68047fdf16ff23fd6f71ddc825ad14aa907cf6c20921aa02da808921799745",
+      "proofSha256": "45c5b1e19cda8fa925b7e653c08844bc94cd39f6cb00b8819554b8c927faeeb3",
       "recordCount": 5
     },
     {
@@ -1822,7 +1846,7 @@
       "localBatchId": "v106-pending-independent-2026-11-11-001",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/mia/v106-pending-independent-2026-11-11-001.json",
-      "proofSha256": "1329b482a39720e9a6d7fc33a7871b9cacd9f61cd2b6bf294fcfeff980a277ed",
+      "proofSha256": "1fe7e5168eb6f6bc527e6fcec90f9a023c9184bf8b41c28453108d2a910d21a9",
       "recordCount": 1
     },
     {
@@ -1830,7 +1854,7 @@
       "localBatchId": "npm-2026-11-18-001",
       "publicationDate": "2026-11-18",
       "proofPath": "/publication-proofs/npm/npm-2026-11-18-001.json",
-      "proofSha256": "538694a810f74c1761fc1ef1333f37b9746bc08222f2bcf993979c5eddc1cbd1",
+      "proofSha256": "9796854b8474f63f2ac350369efc502a0b4efcc1ed9028a5cae46bec9393bb77",
       "recordCount": 1
     },
     {
@@ -1838,7 +1862,7 @@
       "localBatchId": "npm-2026-11-18-002",
       "publicationDate": "2026-11-18",
       "proofPath": "/publication-proofs/npm/npm-2026-11-18-002.json",
-      "proofSha256": "c7d822cb9d7d91c5f1ba7d9f2ef7142b9622db27fdc94827c48b04edbfa5c4fc",
+      "proofSha256": "8c4f759164d27489de83d32ca0c5e4931faccf2c17f24b3745edb4e4b138ca05",
       "recordCount": 4
     },
     {
@@ -1846,7 +1870,7 @@
       "localBatchId": "npm-2026-11-18-003",
       "publicationDate": "2026-11-18",
       "proofPath": "/publication-proofs/npm/npm-2026-11-18-003.json",
-      "proofSha256": "94b7d54742fd97b0aabd588675da358ef31239ada9bdcad8692cabb56b9f75de",
+      "proofSha256": "a3c1045566f81832d302523038e9db7516fef52b09f68f65fdf428f9a036dddc",
       "recordCount": 19
     },
     {
@@ -1854,7 +1878,7 @@
       "localBatchId": "npm-2026-11-19-001",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-001.json",
-      "proofSha256": "93a7d45bd24d7a245487af3201907f344d6c7090b081a6a5fb776bd467bb812a",
+      "proofSha256": "481daffcb4e7bfbeda6fd9bdaace3adae847cb974753b7c90f6fd55c3856e99d",
       "recordCount": 101
     },
     {
@@ -1862,7 +1886,7 @@
       "localBatchId": "npm-2026-11-19-002",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-002.json",
-      "proofSha256": "d3c98cbbabce5495f4f27a9264262541616797c9aa6ac3b61f188913733c4ef3",
+      "proofSha256": "87512ae4db24f5fa479b28bc1f69d4f9ac54d85d441f11eb3e231b1aad222702",
       "recordCount": 73
     },
     {
@@ -1870,7 +1894,7 @@
       "localBatchId": "npm-2026-11-19-003",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-003.json",
-      "proofSha256": "f52ad260508859d8ac11b09b275deaffe7487f247bbeb5ef1777b43128e36c07",
+      "proofSha256": "13e117b8b1568e87b95327523cdb6bf6550a3fdee17bb8fa0104335c85f328c2",
       "recordCount": 281
     },
     {
@@ -1878,7 +1902,7 @@
       "localBatchId": "npm-2026-11-19-004",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-004.json",
-      "proofSha256": "f4c6305d627f45ea33cd819b578df65c542e6a50bb2a6bc6b985c4c0f1196f36",
+      "proofSha256": "17e13e83ae031e0b1614f63c038f43718ade3ce59f9089652ba4281611825d55",
       "recordCount": 474
     },
     {
@@ -1886,7 +1910,7 @@
       "localBatchId": "npm-2026-11-19-005",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-005.json",
-      "proofSha256": "ad1508f1afe39a6b91feab8bf6d3fde5d263582cb2c037e9fc2279a23c005a0b",
+      "proofSha256": "504072fe689a0802872d6095057d86e989a8a194c9eb1c812fe72bba6711c3d0",
       "recordCount": 98
     },
     {
@@ -1894,7 +1918,7 @@
       "localBatchId": "npm-2026-11-19-006",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-006.json",
-      "proofSha256": "efd7ff22eae250613c6b9865d84c2a655e95494e4d5aa5b9b64092ad980f0bc9",
+      "proofSha256": "aa9019b19d6a1db9b647e5703bb42318d5e19b7db4c257a67a7824aeef18bc4f",
       "recordCount": 446
     },
     {
@@ -1902,7 +1926,7 @@
       "localBatchId": "npm-2026-11-19-007",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-007.json",
-      "proofSha256": "47c811604478ebda25c60ff6893d580661e34d5f1512a7166c57f1c272bb2e03",
+      "proofSha256": "adbbed9ecf65960d08563d0d4a7bb19f4f27d30a15657171ed8d5b62e84aff52",
       "recordCount": 436
     },
     {
@@ -1910,7 +1934,7 @@
       "localBatchId": "npm-2026-11-19-008",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-008.json",
-      "proofSha256": "b3720dd8487ddd465367084b2093fed0b014b69c2101590dd720cceb99cead7f",
+      "proofSha256": "984d2bdc610e07f257f70a8b347f555bf6f8b7b70ab8cea3abdd910fcfa79236",
       "recordCount": 424
     },
     {
@@ -1918,7 +1942,7 @@
       "localBatchId": "npm-2026-11-19-009",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-009.json",
-      "proofSha256": "ea64449c8097416433cd6acc9ff2e4e69365cd9f60874fd35bdad008b777cbd1",
+      "proofSha256": "d578dffb0c7a87a887655704e1ec70c0a92d392720a717af7295c694e0c26f2b",
       "recordCount": 430
     },
     {
@@ -1926,7 +1950,7 @@
       "localBatchId": "npm-2026-11-19-010",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-010.json",
-      "proofSha256": "50926ec278006810cdb417c9971d8dc86439c0484ed10846ce8f5b28a9ededfd",
+      "proofSha256": "28b2aad94f119ca5c54e34862ce98eccf6c2426a52f464eb3cfc394a210f9af2",
       "recordCount": 391
     },
     {
@@ -1934,7 +1958,7 @@
       "localBatchId": "npm-2026-11-19-011",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-011.json",
-      "proofSha256": "a06d4e4db3ce0c46dd9590fb9ba13d58a29ab0f07a715211d45ff99e42079be6",
+      "proofSha256": "75b167493753c81234b65eea02ae2e7c4215260c5381e824c8137466cccbedda",
       "recordCount": 374
     },
     {
@@ -1942,7 +1966,7 @@
       "localBatchId": "npm-2026-11-19-012",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-012.json",
-      "proofSha256": "06efd4d38fea44a7964ecbd3e11486caf2df9613b1bee3b85eaea945b6cbd837",
+      "proofSha256": "e2415be28de6ba5a6881c6593fceb82f330eb66e2edb23a6608488c4dbdc0a02",
       "recordCount": 350
     },
     {
@@ -1950,7 +1974,7 @@
       "localBatchId": "npm-2026-11-19-013",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-013.json",
-      "proofSha256": "873b1817f6671001c2e1fe74b5d232c6c3ae99cdc42b0b9fb112fb7ef47203a8",
+      "proofSha256": "72964b0bdec465df253c87d1631da968069c133f04566193b274f67e36a2155c",
       "recordCount": 373
     },
     {
@@ -1958,7 +1982,7 @@
       "localBatchId": "npm-2026-11-19-014",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-014.json",
-      "proofSha256": "5ee8a4954af95f69c72cd87ff835036cb5dd13d2f54775c09916206d38e3f58a",
+      "proofSha256": "8e6b848c69d90202e03a4a3fc8fe29e34ce868471bc0a1dfd709d33def681956",
       "recordCount": 330
     },
     {
@@ -1966,7 +1990,7 @@
       "localBatchId": "npm-2026-11-19-015",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-015.json",
-      "proofSha256": "10812b07dfca536504beb818ee6b728466f528de56dad351a997ee22cd7b2402",
+      "proofSha256": "7b9848ad1ee2307507748885a9ca07c39421e92019fb86be5f63e14da0fb187f",
       "recordCount": 334
     },
     {
@@ -1974,7 +1998,7 @@
       "localBatchId": "npm-2026-11-19-016",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-016.json",
-      "proofSha256": "0ac441f373a225398e594fe487b21043d888297d8f4168987e1edf90be23e02e",
+      "proofSha256": "fbc4950aa0789b50f1bd13de1acb26717bac2957455901a142b821c83e2531b2",
       "recordCount": 477
     },
     {
@@ -1982,7 +2006,7 @@
       "localBatchId": "npm-2026-11-19-017",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-017.json",
-      "proofSha256": "508e503c46ff97f27154c51da1af8e4dbabf5c8fb1e9291d884b3fdeec41f16a",
+      "proofSha256": "80a8cbdf60fb04d22223cd4679e0596f2c12e2969cfabe10ed0d433720cbc3d0",
       "recordCount": 475
     },
     {
@@ -1990,7 +2014,7 @@
       "localBatchId": "npm-2026-11-19-018",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-018.json",
-      "proofSha256": "117deec8e7bc5cf4e97d5e7373b08a773910ce3a5d1d0a5c82b17753cf3d2831",
+      "proofSha256": "ca32e1d9bd3030d70ae5498725c076ed06d55914a9aa9cb3bcafef1ea2b41091",
       "recordCount": 470
     },
     {
@@ -1998,7 +2022,7 @@
       "localBatchId": "npm-2026-11-19-019",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-019.json",
-      "proofSha256": "52a3e242e408cc14d9e1a0eaf149de5a870b9d70d8dfca4ae3ee119dff310e68",
+      "proofSha256": "0daa4a64fa236ee289baf256becfa6fb5e25c685ac1f378d9f8ae73002e528b7",
       "recordCount": 484
     },
     {
@@ -2006,7 +2030,7 @@
       "localBatchId": "npm-2026-11-19-020",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-020.json",
-      "proofSha256": "3711f0c65cc296d7b7e8025d4c6daf43ad0dc18ab227fafbf5ea6111f75199fa",
+      "proofSha256": "0aa174fc5435953a9465b4e3870f65aaa6c4ef38dbc28c4fb73378dc1cd55fe0",
       "recordCount": 481
     },
     {
@@ -2014,7 +2038,7 @@
       "localBatchId": "npm-2026-11-19-021",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-021.json",
-      "proofSha256": "20eb9db77aa0e2d30b619acf8fd0931c40878d476086c7ba6f8762af651d30a8",
+      "proofSha256": "b1a9218664d61487ac83b7a8fbb9c1db7dab0c229f6a386f5ef7f4b4d6b79156",
       "recordCount": 486
     },
     {
@@ -2022,7 +2046,7 @@
       "localBatchId": "npm-2026-11-19-022",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-022.json",
-      "proofSha256": "217cfc8d0a5114fbf8caa1e7de7218bc3e3b3bb3d64ce96c74326bd8f28d0386",
+      "proofSha256": "eacda355932f96be679c3d8ae16bed38a14dc11f638832c63fe07f6b2bce418c",
       "recordCount": 422
     },
     {
@@ -2030,7 +2054,7 @@
       "localBatchId": "npm-2026-11-19-023",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-023.json",
-      "proofSha256": "0b8042233eb6645d78440058c5dfb0e986829024e324d068e0a57aca17427504",
+      "proofSha256": "148c8222ae1dd5f1eebac29655f8a89245f3f64c7bc655f5a2bfbaede9c03b2a",
       "recordCount": 409
     },
     {
@@ -2038,7 +2062,7 @@
       "localBatchId": "npm-2026-11-19-024",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-024.json",
-      "proofSha256": "911f9b3fcbfb7f8b2ecbe106bd903592e35e843df8f0db2a203c8af5bc9ba594",
+      "proofSha256": "695138fb03ab6fbe3e8e603f523f579b76b98b352af160f8a37aeec39c0ebbfe",
       "recordCount": 417
     },
     {
@@ -2046,7 +2070,7 @@
       "localBatchId": "npm-2026-11-19-025",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-025.json",
-      "proofSha256": "0b8cea3949165953cacf72297b8dc938f531cc78f760f5425aa89e8e6fdc02bc",
+      "proofSha256": "9ba1643bc16ab342ef8d54b7fd2b7b85c36f41bc9d71d82f06a5e0d3052af886",
       "recordCount": 415
     },
     {
@@ -2054,7 +2078,7 @@
       "localBatchId": "npm-2026-11-19-026",
       "publicationDate": "2026-11-19",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-026.json",
-      "proofSha256": "cbb91313b9053745a811974e783ce1c4bcd0c432d2cdd886feccbe89361f6f2d",
+      "proofSha256": "007c0a829a19d29b3349c3321a9921b014d7476b2c51b3ba89f7b71744f74472",
       "recordCount": 384
     },
     {
@@ -2062,7 +2086,7 @@
       "localBatchId": "npm-2026-11-19-027",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-027.json",
-      "proofSha256": "0074eb4f2519cb13d62fd98204b271c9c13efb7dd110f1a11620beb890a13822",
+      "proofSha256": "db1ca0acb523d9a72930caee4805be4b4d32627bedd0b52bb8c100202d5f8bd1",
       "recordCount": 404
     },
     {
@@ -2070,7 +2094,7 @@
       "localBatchId": "npm-2026-11-19-028",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-028.json",
-      "proofSha256": "52585fb9758ca1943c458d612c90d72db9e966e97e29e63b25b233b5874528f1",
+      "proofSha256": "ce722462df776de4a4f611bfb30db8e17f845cddebbbbd5d4d4ce5a1bbb77a08",
       "recordCount": 410
     },
     {
@@ -2078,7 +2102,7 @@
       "localBatchId": "npm-2026-11-19-029",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-029.json",
-      "proofSha256": "c8410faea8eb0461b8782afa981ba150612929083cb118641fc81b431fd87f7a",
+      "proofSha256": "998f1f27d06d594a0a42bde73dfb466a2a9f1f81e2be6d253c705f9196f3a0a1",
       "recordCount": 402
     },
     {
@@ -2086,7 +2110,7 @@
       "localBatchId": "npm-2026-11-19-030",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-030.json",
-      "proofSha256": "9e88efe13db6432fc0492a0937c8f1f3058a1cecf00e9d4846f3de18c33051c4",
+      "proofSha256": "1d329670ac5ce8881231c15adfdc96d9dd1f6453e04f505e6386c00627e3e970",
       "recordCount": 364
     },
     {
@@ -2094,7 +2118,7 @@
       "localBatchId": "npm-2026-11-19-031",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-031.json",
-      "proofSha256": "47aee3c16a0399ca51d0c11246f5c26008efa4d5d8fec24eaf4d2bbe5b84394c",
+      "proofSha256": "247d9612f7b3101560fafd05bd53f989ff05171b9f123331f211b42bd626bb73",
       "recordCount": 355
     },
     {
@@ -2102,7 +2126,7 @@
       "localBatchId": "npm-2026-11-19-032",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-032.json",
-      "proofSha256": "591e083f856535f4a4bba6ee81b0daf6e08ba62629bc4db4e915adb761451c1f",
+      "proofSha256": "a03f2832595bf96e6ab6de03da46d130defd45e3520af71c32bad60c83ff7ced",
       "recordCount": 361
     },
     {
@@ -2110,7 +2134,7 @@
       "localBatchId": "npm-2026-11-19-033",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-033.json",
-      "proofSha256": "bf79ce00ca53167101b9f24329316ef37be533d6b6c334dc99aa93bec18a06dd",
+      "proofSha256": "7f7fd89639406039804821120cb0bd0ddc80aab3388689aa7465f9e3afa00098",
       "recordCount": 349
     },
     {
@@ -2118,7 +2142,7 @@
       "localBatchId": "npm-2026-11-19-034",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-034.json",
-      "proofSha256": "32d32513bcfb870fcf4ca81df6ca43270ad99207c5f2da8452a920106f666f1f",
+      "proofSha256": "91a4b59a97d0063c521a542fc91a7f8702b2e628d3df3b1f24446cde617157b4",
       "recordCount": 353
     },
     {
@@ -2126,7 +2150,7 @@
       "localBatchId": "npm-2026-11-19-035",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-035.json",
-      "proofSha256": "fb9c2760534bc412e33fa2e418dae2579c9c0d515e5f0613ce27d670b0e52afd",
+      "proofSha256": "b7d807cfa4d2826c9f0bf6e387ab2c0170a955f64c4beebccc605966d55e24a3",
       "recordCount": 348
     },
     {
@@ -2134,7 +2158,7 @@
       "localBatchId": "npm-2026-11-19-036",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-036.json",
-      "proofSha256": "af5839e089ee70e62a950a9e7f297b48e1c32864c306050e8e1889c8bf8cef90",
+      "proofSha256": "51dbd9b2ce716b2aa845444a894fa98bb363c0e05fe95d8a31fb0f8a9aca61b3",
       "recordCount": 350
     },
     {
@@ -2142,7 +2166,7 @@
       "localBatchId": "npm-2026-11-19-037",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-037.json",
-      "proofSha256": "76270a62d193dfbe7540b0b8ce16ed6b6bd46ae7b35cfb4a390252a08b8d505a",
+      "proofSha256": "1630893f43591830b8cf661dc0c7f3594803821ea649e4ca7b5fa1afa50390fd",
       "recordCount": 353
     },
     {
@@ -2150,7 +2174,7 @@
       "localBatchId": "npm-2026-11-19-038",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-038.json",
-      "proofSha256": "4133de1c35ff7a4e077df327556b1c3d4311c2e1a756a55a193cd636d03103fd",
+      "proofSha256": "5ff09b52e673f2aa36345a2ec0663fe560cb45d204640861a917ce7be4bc7428",
       "recordCount": 356
     },
     {
@@ -2158,7 +2182,7 @@
       "localBatchId": "npm-2026-11-19-039",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-039.json",
-      "proofSha256": "3e630c7f9502ba1c3cbb78edb54abf99838bdd6442eb55985414498b3d2d8575",
+      "proofSha256": "a1d2d36a3316e2c43502b264f5721d9cf351d98cb04c008371c66bc94730dad2",
       "recordCount": 341
     },
     {
@@ -2166,7 +2190,7 @@
       "localBatchId": "npm-2026-11-19-040",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-040.json",
-      "proofSha256": "3c4ab9009ef81ddc84a69641c2398fa87cd57f3f827545b649295d3e90cba67e",
+      "proofSha256": "825e7b1e2d7034b1d81f91ce4ce8a986f045dd015b44515bcb8b16fccdac17c8",
       "recordCount": 274
     },
     {
@@ -2174,7 +2198,7 @@
       "localBatchId": "npm-2026-11-19-041",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-041.json",
-      "proofSha256": "8b69e2b5ae1c90cadb27e9caafc051d626cd086b0a09333ccb0c49c4a5d33f77",
+      "proofSha256": "a26356be1301019fd312df1ae3b86d87a5491f9a41cd302ec5868a23b7e8b0c1",
       "recordCount": 302
     },
     {
@@ -2182,7 +2206,7 @@
       "localBatchId": "npm-2026-11-19-042",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-042.json",
-      "proofSha256": "27fc72f55c4599b53c2d9d5db3ee84d7336a52018fae4666f201d3b77583177e",
+      "proofSha256": "2549af092caf714f3ddf0eef939c84e485b8c275ede3d5c9797323eaa6eb973b",
       "recordCount": 280
     },
     {
@@ -2190,7 +2214,7 @@
       "localBatchId": "npm-2026-11-19-043",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-043.json",
-      "proofSha256": "55458974ce17eddb16e8e2401a200a8c94cc253b9edd2f273d0932f50a4d7eb7",
+      "proofSha256": "8a3098372d14f4a237acfa5aefb35ded668b1252044ea19d4573c19792804b02",
       "recordCount": 280
     },
     {
@@ -2198,7 +2222,7 @@
       "localBatchId": "npm-2026-11-19-044",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-044.json",
-      "proofSha256": "6e011ac2f1cec195d025fe407b5daccfa1ad22c5740f4efa961595ed47fba37b",
+      "proofSha256": "f00ecaa808a4c8b9ca45b08fd9b68156c5960b25bc3b1ed8135f42a99ff0f168",
       "recordCount": 290
     },
     {
@@ -2206,7 +2230,7 @@
       "localBatchId": "npm-2026-11-19-045",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-045.json",
-      "proofSha256": "ed47c3e42e3f1f6af6e8670378aa710f549b26265bdd4a6e35614b404954ff43",
+      "proofSha256": "e85f45a555b8e68e2616023955f1499d696615fb3700020f6866f284ea16a684",
       "recordCount": 298
     },
     {
@@ -2214,7 +2238,7 @@
       "localBatchId": "npm-2026-11-19-046",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-046.json",
-      "proofSha256": "dd91259fa0f1c08c398ae4d02f851cf8b0463e8e17837a10a86bf460f0a9bf93",
+      "proofSha256": "eb129ee0b64cf00113b9ec32b219f75d499844ea809fe756caad0f1f42d3d477",
       "recordCount": 265
     },
     {
@@ -2222,7 +2246,7 @@
       "localBatchId": "npm-2026-11-19-047",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-047.json",
-      "proofSha256": "960d6cb242f871d9cdeeb2bf0981925696dff40cad3cf7a938e347726fa99634",
+      "proofSha256": "12d670d0faa3a2270f8d5fa515c5a41d145f2015ffa3ca17dcce10a0f3f2d665",
       "recordCount": 266
     },
     {
@@ -2230,7 +2254,7 @@
       "localBatchId": "npm-2026-11-19-048",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-048.json",
-      "proofSha256": "2ad68411412149ab3c8e3d9e379823a8fc4e5a7744978f6fb37f368a765e52eb",
+      "proofSha256": "c0ab7f8bec9a191d0fcef22fb1d0e27fa4752e8ce9f3be8999ad0e5cabf67080",
       "recordCount": 257
     },
     {
@@ -2238,7 +2262,7 @@
       "localBatchId": "npm-2026-11-19-049",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-049.json",
-      "proofSha256": "753c91c71a456414c7118d50bd7b4f41eaa64e78ada4c9001ab8d8bb0a9fb6bc",
+      "proofSha256": "f34f11bbc26580c5a9df73091ba94086184bfd5c073e0e74f84baac180c86505",
       "recordCount": 309
     },
     {
@@ -2246,7 +2270,7 @@
       "localBatchId": "npm-2026-11-19-050",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-050.json",
-      "proofSha256": "e44322b43e8056703d8feb16d93fcc41cc3b93e32c3add7e9c4f5f5bdf88dc92",
+      "proofSha256": "995b17be8570f845c3855f1bb0f36e00a86f2bdda6909736335310c3ec2bb62b",
       "recordCount": 276
     },
     {
@@ -2254,7 +2278,7 @@
       "localBatchId": "npm-2026-11-19-051",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-051.json",
-      "proofSha256": "edfde6a555879a8914d7874385abb300f9538be2a4615487bcd976013508cce9",
+      "proofSha256": "2c5cc0e64d65a9136e7ac5ff689d6918544835fefc41bcee760ae2777e8c92e0",
       "recordCount": 289
     },
     {
@@ -2262,7 +2286,7 @@
       "localBatchId": "npm-2026-11-19-052",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-052.json",
-      "proofSha256": "7a6a6a1ee6b445f70625429ad3936932d30993b67243a495c43cd77de59d52e1",
+      "proofSha256": "31398b5f6ee44adc71c3e68a6e284372d7cc89f0f0733fe9d3f4e7d8264b5180",
       "recordCount": 292
     },
     {
@@ -2270,7 +2294,7 @@
       "localBatchId": "npm-2026-11-19-053",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-053.json",
-      "proofSha256": "72b7bd8a80fd9783ba30b0b1ea3c01c623c66e73651c8d36ef5045d83cc8e383",
+      "proofSha256": "fb744f83586863f9360ca15802f9cf519f7a335cf02ca83b8be38ff89b4e5c5f",
       "recordCount": 295
     },
     {
@@ -2278,7 +2302,7 @@
       "localBatchId": "npm-2026-11-19-054",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-054.json",
-      "proofSha256": "bf78bb807cfe7eea824c22f0df8c03224fcd5e7db82e2258bb082eea2fa9e349",
+      "proofSha256": "55aee1c2a3d4170dfb1ed613aece4f335303123fc13030a78a72c53e4b968a19",
       "recordCount": 300
     },
     {
@@ -2286,7 +2310,7 @@
       "localBatchId": "npm-2026-11-19-055",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-055.json",
-      "proofSha256": "6727877b99344311c5e28c166850b3dc84d75feaa69af1c1f7179f4cadebee79",
+      "proofSha256": "0f2936b220b6fc8b8687e67a36b920191daa2b4bed542571bd9639b8ef5f1785",
       "recordCount": 296
     },
     {
@@ -2294,7 +2318,7 @@
       "localBatchId": "npm-2026-11-19-056",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-056.json",
-      "proofSha256": "75daa96e1b318fa919224903593d8894de481148c5340e4377eec62f01eaa5fc",
+      "proofSha256": "f166e15ac57630eee8c78cdd1117d9981d39d8e9fc00137afebddde23226a768",
       "recordCount": 295
     },
     {
@@ -2302,7 +2326,7 @@
       "localBatchId": "npm-2026-11-19-057",
       "publicationDate": "2026-11-20",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-057.json",
-      "proofSha256": "f21736cc9b35bc57a818cbbeb72780b259b8ff93db78299afd2b9da8c783492d",
+      "proofSha256": "44a0959f1044929fac9ccf54f34b4f6a46315faf02a679831d4c9a2ddf81ed8e",
       "recordCount": 311
     },
     {
@@ -2310,7 +2334,7 @@
       "localBatchId": "npm-2026-11-19-058",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-058.json",
-      "proofSha256": "67a52a42185ea0be8bdf5b2bad1914f849035f32835c10c9a8e53952f2f3d17a",
+      "proofSha256": "9a6900136c5dd1017c731e26e844a241e0539c68f6d8bb2ec474d3f59bb760bb",
       "recordCount": 310
     },
     {
@@ -2318,7 +2342,7 @@
       "localBatchId": "npm-2026-11-19-059",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-059.json",
-      "proofSha256": "a1baf35e8d57fa4477e2621923195383fa616910c71424eef1593a61c9a6f46b",
+      "proofSha256": "c9f83a43ab9804a933d29f14db37029e384ae09d8858e75cc282bc6bb876e154",
       "recordCount": 294
     },
     {
@@ -2326,7 +2350,7 @@
       "localBatchId": "npm-2026-11-19-060",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-060.json",
-      "proofSha256": "e952747f6f16aab080a4fd6d3555d168894d2aa19a6c65d32363e958a0225283",
+      "proofSha256": "4540b82485774bb89270baf3c0a79de62f428e0e7706e25dc44b42ff39fd9466",
       "recordCount": 309
     },
     {
@@ -2334,7 +2358,7 @@
       "localBatchId": "npm-2026-11-19-061",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-061.json",
-      "proofSha256": "7ee2840d089b59db0d43b39f2419a368815b3b4a5fb6abad1e7d29273f50388d",
+      "proofSha256": "0eb26bf5f38b0b38001a045b0af97f6037959e363e5be4183f56eb26886aad19",
       "recordCount": 293
     },
     {
@@ -2342,7 +2366,7 @@
       "localBatchId": "npm-2026-11-19-062",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-062.json",
-      "proofSha256": "7d239f3d0161f464b1065b807a3557f036ba159078d29fb1ebcc95bbc3309000",
+      "proofSha256": "f3cb3557d1e3b465e50640bea1746ff48a426fd8caa22833d2fe06ad731f077a",
       "recordCount": 300
     },
     {
@@ -2350,7 +2374,7 @@
       "localBatchId": "npm-2026-11-19-063",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-063.json",
-      "proofSha256": "b576cdb60502222bdf23dc1186998919309bc0080d337c5db26622fecc764ac9",
+      "proofSha256": "7c6e8a72ca4ec42d6939ab229afcafbdb79b21d72b82218abb0db8683c9bc566",
       "recordCount": 275
     },
     {
@@ -2358,7 +2382,7 @@
       "localBatchId": "npm-2026-11-19-064",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-064.json",
-      "proofSha256": "cef0fe7bf68a609e37db86852d183bdfcd7b4eb4e109422f493d6d3f9c035cf3",
+      "proofSha256": "1eb599edd13aba68650d3c9c89bfe058048b2848ac2f07c7933ca1a208d37232",
       "recordCount": 262
     },
     {
@@ -2366,7 +2390,7 @@
       "localBatchId": "npm-2026-11-19-065",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-065.json",
-      "proofSha256": "8d7712fed21b47ec3fd14b8cc2119802fb1988b88b5a472a72ca2883316e1255",
+      "proofSha256": "fa409707875c38a773deac3981f57d3f46bf9a43f68e7bcebe8dec19b0f0d53b",
       "recordCount": 282
     },
     {
@@ -2374,7 +2398,7 @@
       "localBatchId": "npm-2026-11-19-066",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-066.json",
-      "proofSha256": "4ec937a5624bba2fbb335cd195988749bedc8cd1c10ea0e946991048005780af",
+      "proofSha256": "faa3e0cf5485429941eedabc939d5daca9f7c6a8cccbe24d8c72efb19ed54719",
       "recordCount": 280
     },
     {
@@ -2382,7 +2406,7 @@
       "localBatchId": "npm-2026-11-19-067",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-067.json",
-      "proofSha256": "389da99ec1ff6ce706ebabb4d0a84edda33dc3790efa2684e127732759016c2b",
+      "proofSha256": "698f71888fc1a2a50fdb4bd9229ec21a7da2c54218a89335a820dec855c0cd70",
       "recordCount": 281
     },
     {
@@ -2390,7 +2414,7 @@
       "localBatchId": "npm-2026-11-19-068",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-068.json",
-      "proofSha256": "b3b8fc87c74b60772bedb893d2f323c9c26f49685eb22049b43f70e77de41ad8",
+      "proofSha256": "5a2ddd8924151c28b9937829b2447bf2361376ae2bdc0eadfcb6a8a2348d3092",
       "recordCount": 297
     },
     {
@@ -2398,7 +2422,7 @@
       "localBatchId": "npm-2026-11-19-069",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-069.json",
-      "proofSha256": "0df9a00f14418d1488068b8c962080de5086704caadb5c8d46b622a8bc05cea4",
+      "proofSha256": "97cf3565dcb8ae6f41edf58b0683103b6ad5167a20f660baa1389b07cb1ed2ec",
       "recordCount": 283
     },
     {
@@ -2406,7 +2430,7 @@
       "localBatchId": "npm-2026-11-19-070",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-070.json",
-      "proofSha256": "59899b79ffb57e4e655d12c7de4206499086ad238931644ba94d97461dc106c7",
+      "proofSha256": "803fc5f6f0168ed328b337634af0166c44a49bf32d83411655c4b407387c6ce5",
       "recordCount": 313
     },
     {
@@ -2414,7 +2438,7 @@
       "localBatchId": "npm-2026-11-19-071",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-071.json",
-      "proofSha256": "43e12bc8c57d0baa56b59f606a20d227ec6c4afe4d01dc68b64cf7a1bfe2a482",
+      "proofSha256": "e7c157cf58ca757d6ce12b975a786d621b131ddf1023612ed8c605c641ccb254",
       "recordCount": 287
     },
     {
@@ -2422,7 +2446,7 @@
       "localBatchId": "npm-2026-11-19-072",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-072.json",
-      "proofSha256": "8f5b1c195561633346070707e7d107305be4f1756ceb348d2ff874ccc42d1042",
+      "proofSha256": "51c6b53052f6b18380fc64052ade752cdede431011dd8abf475838ba535e251b",
       "recordCount": 261
     },
     {
@@ -2430,7 +2454,7 @@
       "localBatchId": "npm-2026-11-19-073",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-073.json",
-      "proofSha256": "a6357b189503833e6ade2e7bcfca453e5e1b67376a49215032538971a684ccf0",
+      "proofSha256": "f7aa6d1803a585181207c33289259a07f9866029c3e9d60874ccd7ce11c988c3",
       "recordCount": 263
     },
     {
@@ -2438,7 +2462,7 @@
       "localBatchId": "npm-2026-11-19-074",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-074.json",
-      "proofSha256": "32850e37e0ebf0dd7d8f6169610e09e3463d0ebaadc52f71ddad3cf97ce10ea2",
+      "proofSha256": "9562b2e2572ccfc5dc81c8c3cff80a5b90dc4b2eb8c510985b4c6299d07c38cc",
       "recordCount": 263
     },
     {
@@ -2446,7 +2470,7 @@
       "localBatchId": "npm-2026-11-19-075",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-075.json",
-      "proofSha256": "7fb13e6f9b9a6fd3e19ac834454ec6263aa9bf54e408a2964e33fe14baff2d40",
+      "proofSha256": "5541eaee02bef6747ca3eafd04015f7081cc545dac2b2fe514041e9717da0298",
       "recordCount": 277
     },
     {
@@ -2454,7 +2478,7 @@
       "localBatchId": "npm-2026-11-19-076",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-076.json",
-      "proofSha256": "33f9a9a04854b528683d8e7790d69a37c79109ffd1947e60aa79d8530cefd20d",
+      "proofSha256": "e4b491735ad66362dea817fb79ed9e9731ae90f4165493a8642268f7bb3c4137",
       "recordCount": 273
     },
     {
@@ -2462,7 +2486,7 @@
       "localBatchId": "npm-2026-11-19-077",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-077.json",
-      "proofSha256": "63d4838e1c8f8edbe389a6501ac784eb3d51c922c79add8b77c15d811b5f7e2c",
+      "proofSha256": "2eb51f3ba1eb2ad6faba828b98d837b4b2ed28869654c5d2487b13c0c024e7a3",
       "recordCount": 245
     },
     {
@@ -2470,7 +2494,7 @@
       "localBatchId": "npm-2026-11-19-078",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-078.json",
-      "proofSha256": "d1eeca17ddddf195ba794c12824ada505c36904653d525e639d3d7cfcd66a95c",
+      "proofSha256": "15f6d6906d60346c9ccd43ba70f821ab4b25fa51088b98ac0c8e6e600e6e2984",
       "recordCount": 259
     },
     {
@@ -2478,7 +2502,7 @@
       "localBatchId": "npm-2026-11-19-079",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-079.json",
-      "proofSha256": "69358dce92160e35ad494084dd5b2d5b17168178b05fd56e62f034265fafe620",
+      "proofSha256": "624cce93d387c41cba7be28a3d47432358404d701b9914dda7fe0ea77dc81162",
       "recordCount": 256
     },
     {
@@ -2486,7 +2510,7 @@
       "localBatchId": "npm-2026-11-19-080",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-080.json",
-      "proofSha256": "d1e3f9049879dddf37cf29ce1b9bdcc53e0974e9180510f01c5c75c2d54bf769",
+      "proofSha256": "a1b70a38261bd9fb62237a3aa81956cb3254f0409fa1d458b872ede3c05ba71e",
       "recordCount": 286
     },
     {
@@ -2494,7 +2518,7 @@
       "localBatchId": "npm-2026-11-19-081",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-081.json",
-      "proofSha256": "294ac4dcd4ba78cde3232fcf08836d70ec7951cdbb980cad7169d8d7c0f57de2",
+      "proofSha256": "19da8c9df5ab62e87d27d29f0691daa0f0eb0855dde8d4bd90c678ffd6b8749c",
       "recordCount": 265
     },
     {
@@ -2502,7 +2526,7 @@
       "localBatchId": "npm-2026-11-19-082",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-082.json",
-      "proofSha256": "d325d94fb55deb6cb2b7d60412c7114230f6ff6b92d0f0aa60c5bafdf42b243e",
+      "proofSha256": "8bb24484299683cde19d2c5bddc1cc0b9e93892f103dd5751255f1e0af0251ca",
       "recordCount": 257
     },
     {
@@ -2510,7 +2534,7 @@
       "localBatchId": "npm-2026-11-19-083",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-083.json",
-      "proofSha256": "5a94967d77d986586d23062451551a986993cdd1e9cf6d9f20da94a03300825c",
+      "proofSha256": "814a7fa2a04dfaa7dba7c85dffc3bd0efbbc11d6aa9e8b072b1eb2962648bd73",
       "recordCount": 257
     },
     {
@@ -2518,7 +2542,7 @@
       "localBatchId": "npm-2026-11-19-084",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-084.json",
-      "proofSha256": "5a728416601074d1a9102011d9ae08cf579837af6edaa2fea98614c126ca53cd",
+      "proofSha256": "c00ef18f31933e41162158590b1de56f25dc8a1c0c62b78d3e91c9e715c6c967",
       "recordCount": 286
     },
     {
@@ -2526,7 +2550,7 @@
       "localBatchId": "npm-2026-11-19-085",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-085.json",
-      "proofSha256": "a6bd3f7f745183e931fa755484f7fe24072ddcf20c5933ab80fbaac5d102a56d",
+      "proofSha256": "9867794401821ab850bce7dcea7e7f03f4917d95ae89fe6af3fe921cd7a8685a",
       "recordCount": 291
     },
     {
@@ -2534,7 +2558,7 @@
       "localBatchId": "npm-2026-11-19-086",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-086.json",
-      "proofSha256": "bb53e8c5f3e82f89649f17ed14917f57eab00a20f2d4d34c21536da230320991",
+      "proofSha256": "4d7b965e0cb0423fa864acc5e08e1601cf4b068d42edb679392011d05c82e41d",
       "recordCount": 280
     },
     {
@@ -2542,7 +2566,7 @@
       "localBatchId": "npm-2026-11-19-087",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-087.json",
-      "proofSha256": "b6253289f195d495bf1d43eb2ed62407c9d6e49365dd0ea8056752ae248495d8",
+      "proofSha256": "49e16d1414f57ef4651a035d4e657685de5f0adfbfead4897324d9345824ae8e",
       "recordCount": 500
     },
     {
@@ -2550,7 +2574,7 @@
       "localBatchId": "npm-2026-11-19-087b",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-087b.json",
-      "proofSha256": "ca065bc6ff1437fc9ba0c7572302ae5d45076311077bcd0d762eb7aa3c58c689",
+      "proofSha256": "bd4477e187a4f80da237f59fb4960964f23d066ed7a9a4842d0d9beadf3ca77d",
       "recordCount": 70
     },
     {
@@ -2558,7 +2582,7 @@
       "localBatchId": "npm-2026-11-19-088",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-088.json",
-      "proofSha256": "db3b4839f934c4015420a6187436ce0e80bcf5cb24209f54a88c1284731a9c15",
+      "proofSha256": "687621f92c9097b461744efdea526a77c7ccbe01c0748d1737b8a110bcafee8a",
       "recordCount": 500
     },
     {
@@ -2566,7 +2590,7 @@
       "localBatchId": "npm-2026-11-19-088b",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-088b.json",
-      "proofSha256": "81533a5f3b127f6e87b8cd6bed9b173ef6dfb5287a3dc1c294c4243ef88b1f7d",
+      "proofSha256": "6227efb734d8e85ac71a2560658b272a40d339428e9ef01a81345f197f182129",
       "recordCount": 117
     },
     {
@@ -2574,7 +2598,7 @@
       "localBatchId": "npm-2026-11-19-089",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-089.json",
-      "proofSha256": "cf527edbdaa839f3e4cac05ad1b4734daea2632079a30ab840bf0b3a60301adb",
+      "proofSha256": "30cac3e54284918afcbff40146feb5644d911c744dabf6981c1a42a5a50d053c",
       "recordCount": 500
     },
     {
@@ -2582,7 +2606,7 @@
       "localBatchId": "npm-2026-11-19-089b",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-089b.json",
-      "proofSha256": "b44dd37a838e81d5e7d49f39e57208c8be05b7f82470f4d66838efd5eda9c360",
+      "proofSha256": "f1d8108ff89d507cbaba325515651e01ba10738b45a519fc96eebc3db23e78cf",
       "recordCount": 77
     },
     {
@@ -2590,7 +2614,7 @@
       "localBatchId": "npm-2026-11-19-090",
       "publicationDate": "2026-11-21",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-090.json",
-      "proofSha256": "fe3af0dce13918da3cc80791ea7ee4b7a02bd77ebef3e9b741197db90d02e319",
+      "proofSha256": "a51be19c163213549763b99a4c88f6dce8a96556601572d1c281381ca19b984f",
       "recordCount": 151
     },
     {
@@ -2598,7 +2622,7 @@
       "localBatchId": "npm-2026-11-19-090b",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-090b.json",
-      "proofSha256": "397fc3ccd1b240fc97dcbd117167f0fa9aa3b53266af9259f570ba705d5d5e8f",
+      "proofSha256": "c07ef137313736fedff18b7d21d7e4b165d967174410dc4c956a09997a97f391",
       "recordCount": 447
     },
     {
@@ -2606,7 +2630,7 @@
       "localBatchId": "npm-2026-11-19-091",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-091.json",
-      "proofSha256": "fefa0e4f4c622ef12ea693de488b2d2227508c11c3cfb668ea377b7bad1612ac",
+      "proofSha256": "273a372829ad8c3f278c44adde930dac6304bf594e60c22a2699846eb0cabb0e",
       "recordCount": 500
     },
     {
@@ -2614,7 +2638,7 @@
       "localBatchId": "npm-2026-11-19-091b",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-091b.json",
-      "proofSha256": "202950be6c8723490e415ddcc8f0f54fd521703c6d9b270d4d85e809727948e5",
+      "proofSha256": "6b24d18fbefef344ee1955144b665c2fda6585d44e1dd230e2eaf2abd1d260d7",
       "recordCount": 28
     },
     {
@@ -2622,7 +2646,7 @@
       "localBatchId": "npm-2026-11-19-092",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-092.json",
-      "proofSha256": "1fa8a38f60154e1a2a3bc7e9b14c32454b2d4c797bc391831b04814347ccbbd6",
+      "proofSha256": "cc6bb4d6c80675f27e9bbc4af0033c4b30f27ea41030c49066782faefdc994d9",
       "recordCount": 498
     },
     {
@@ -2630,7 +2654,7 @@
       "localBatchId": "npm-2026-11-19-093",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-093.json",
-      "proofSha256": "031797bbb9213f9527d296d19afef860a550bd87e5adf3f302143011f77d3b79",
+      "proofSha256": "2bebe5bfc414f6c1b108ef22ca62d31ab65b40be699c1d2329a9ea92610e3a77",
       "recordCount": 497
     },
     {
@@ -2638,7 +2662,7 @@
       "localBatchId": "npm-2026-11-19-094",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-094.json",
-      "proofSha256": "54e38eb08d0b65734d877d445ff09bd3a69d875fd658f83efef67df329a99dba",
+      "proofSha256": "3da08386c56d6089b3bf793dde96830abee72ba0aa235fbdae69c43d60e6893e",
       "recordCount": 500
     },
     {
@@ -2646,7 +2670,7 @@
       "localBatchId": "npm-2026-11-19-094b",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-094b.json",
-      "proofSha256": "d2f6bf7c03c2d2f3497c5e133074ec80d192c322dbd1e5119dbda9a6ad9e5c22",
+      "proofSha256": "a8ca1c732f63178d618085325ca786e9c2184d3b37d95f5397eae3674ad00694",
       "recordCount": 12
     },
     {
@@ -2654,7 +2678,7 @@
       "localBatchId": "npm-2026-11-19-095",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-095.json",
-      "proofSha256": "6cf45f0989d214143b05748eaedf98f98d93d5e399e46e218009bf95a6e8c5fa",
+      "proofSha256": "d01c500dd52181031a0e4908e1d25f0b4d39df87a5d3316d3b65aa9ec169af72",
       "recordCount": 472
     },
     {
@@ -2662,7 +2686,7 @@
       "localBatchId": "npm-2026-11-19-096",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-096.json",
-      "proofSha256": "845ee225530fc2ee7729b015b7ff6620857cc87cdd1cd6cc3e0b87a3c6b49f50",
+      "proofSha256": "3d3894ae20a3efc840472e5713928469d1ea0ea39b004eca42877cafe28d60fa",
       "recordCount": 496
     },
     {
@@ -2670,7 +2694,7 @@
       "localBatchId": "npm-2026-11-19-097",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-097.json",
-      "proofSha256": "f2f170ebf74cb533ed2ea7d918862a156142c0df32479d5a555aed48ec3f1ca3",
+      "proofSha256": "dc5e68ec3125efe8b0218416158342434ed8751c64a963267134cbb05518f0c9",
       "recordCount": 500
     },
     {
@@ -2678,7 +2702,7 @@
       "localBatchId": "npm-2026-11-19-097b",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-097b.json",
-      "proofSha256": "0325de219389084ea6c9504984cc555f1b95019f67e202db15726cc50428ee66",
+      "proofSha256": "f4efff44a54b51b8407dbac92599d8dfc6a13dc22e8e211173035dab4f831933",
       "recordCount": 34
     },
     {
@@ -2686,7 +2710,7 @@
       "localBatchId": "npm-2026-11-19-098",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-098.json",
-      "proofSha256": "43eee0143757c3f4fa33fce3af4cec0b17ddbae33fb0a55615dcb43277b0b301",
+      "proofSha256": "917438f64f36c4bbb8eeb9eb90625f3cb7d4203c22262d20a876acecd64596a2",
       "recordCount": 482
     },
     {
@@ -2694,7 +2718,7 @@
       "localBatchId": "npm-2026-11-19-099",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-19-099.json",
-      "proofSha256": "882860135b11dc7d11d8d4adbc17857e2316e23e7d27e4b6d7ec38a639866d67",
+      "proofSha256": "77071fcc11697b15510ce502cbd82f353b7015d3e0f7d2d56e5a04fb427aaa5c",
       "recordCount": 484
     },
     {
@@ -2702,7 +2726,7 @@
       "localBatchId": "npm-2026-11-24-mv-001",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-24-mv-001.json",
-      "proofSha256": "82e0c4995911c367a59e913ea04733f61a7c88255dbb751be4d01c879c19be3e",
+      "proofSha256": "2aba95ba4537eb36e10fbe57a72c0975763fe702304eb5c2d7ba210ccefc6df4",
       "recordCount": 1
     },
     {
@@ -2710,7 +2734,7 @@
       "localBatchId": "npm-2026-11-24-p001",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-24-p001.json",
-      "proofSha256": "032219fabbd5a138b52dfd2ceae90275eaa70591fd26af76edba99d183432808",
+      "proofSha256": "b57a54e7c4097ba6026b637b730500eeda3b0db665e4bd31a40019a4c0832e1e",
       "recordCount": 18
     },
     {
@@ -2718,7 +2742,7 @@
       "localBatchId": "npm-2026-11-24-p002",
       "publicationDate": "2026-11-24",
       "proofPath": "/publication-proofs/npm/npm-2026-11-24-p002.json",
-      "proofSha256": "cb8b36a0615ddf4ee9eb01f6f2ba81de310652685dd42cd868a68d5222f91ef6",
+      "proofSha256": "7331e3640d993b73862b7d3da36b1fc34175bc3ec72707d234bc79666a7f4809",
       "recordCount": 426
     },
     {
@@ -2726,7 +2750,7 @@
       "localBatchId": "npm-2026-11-24-p003",
       "publicationDate": "2026-11-25",
       "proofPath": "/publication-proofs/npm/npm-2026-11-24-p003.json",
-      "proofSha256": "ee1c0f30048842d4badddf5d533c2b4317b5af865895be91a66de9bc9459afe7",
+      "proofSha256": "20881c595dfffebbe9869f5ef96920f6ca5be5def834b9592dc7843ed20239b7",
       "recordCount": 420
     },
     {
@@ -2734,7 +2758,7 @@
       "localBatchId": "npm-2026-11-25-p004",
       "publicationDate": "2026-11-25",
       "proofPath": "/publication-proofs/npm/npm-2026-11-25-p004.json",
-      "proofSha256": "9d7723026070b9a3ef60e8614297f9224d960cc78b92e30442127530a1f29e53",
+      "proofSha256": "3d1e95017463d9e8479b57e76f06fde4d8728342fdb32a2d63c7ef7768136f9d",
       "recordCount": 386
     },
     {
@@ -2742,7 +2766,7 @@
       "localBatchId": "npm-2026-11-25-p005",
       "publicationDate": "2026-11-25",
       "proofPath": "/publication-proofs/npm/npm-2026-11-25-p005.json",
-      "proofSha256": "2c96f9da1c9c2c18ebb606c928770c72efdbf21f00fa760a2ccf9c801e9258b6",
+      "proofSha256": "858d9221cdbac84438358d5074074e5d45313e6197adbe9868d76c737ec1a9f9",
       "recordCount": 405
     },
     {
@@ -2750,7 +2774,7 @@
       "localBatchId": "npm-2026-11-25-p006",
       "publicationDate": "2026-11-25",
       "proofPath": "/publication-proofs/npm/npm-2026-11-25-p006.json",
-      "proofSha256": "cbc3efdae2c8ada35d2df1ed0909b76731ed2cfe5e578ceb20d64971ceb345b2",
+      "proofSha256": "6cb8a740885489619c7ffaf61a469b4c03daffa1a915e1d5772274a12a9199ed",
       "recordCount": 406
     },
     {
@@ -2758,15 +2782,575 @@
       "localBatchId": "npm-2026-11-25-p007",
       "publicationDate": "2026-11-25",
       "proofPath": "/publication-proofs/npm/npm-2026-11-25-p007.json",
-      "proofSha256": "2a29159663f75140d504296dafa44785b2aad712e9dc65860825c4f0c0ddb6cf",
+      "proofSha256": "32a59078c5240536664bd8990df86b76e7ce03cf25cccd6437a00f187aa6baee",
       "recordCount": 398
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-25-p008",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-25-p008.json",
+      "proofSha256": "06af3b27ba9701ef4b18d9a889dcc9df730eb297dff16655848d676c6c35d451",
+      "recordCount": 249
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-25-p009",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-25-p009.json",
+      "proofSha256": "cf7ba2766afa930719424cf9f089b08663e653b1d6b563bfa9de924949516357",
+      "recordCount": 261
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p010",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p010.json",
+      "proofSha256": "cee552577fc5cc4e156954f89e901be81a9a2d56474c38ae61cd26a7b9e35ec2",
+      "recordCount": 419
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p011",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p011.json",
+      "proofSha256": "a2eceb03d29cc8d100c91ed1764896325a84348e29e7187a635d83a57a0db606",
+      "recordCount": 416
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p012",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p012.json",
+      "proofSha256": "1dac804c09c77342316ce350212b259deba924e56429c24a38c6b7d667e383df",
+      "recordCount": 454
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p013",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p013.json",
+      "proofSha256": "2615c27ecccb31866f0a7ee5529fe8dc1ac75dbab2f96ebca36a2a51516a76b3",
+      "recordCount": 425
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p014",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p014.json",
+      "proofSha256": "9b71a0c090dff039d2c3eb5b524f901d14511b52e03a520adb05dfc44b9c6c66",
+      "recordCount": 436
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p015",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p015.json",
+      "proofSha256": "7bd7e515a1aff517429460a39267d2e72624315b6f18af6ea3774402fd12ca2e",
+      "recordCount": 424
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p016",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p016.json",
+      "proofSha256": "41754fc1afab3f6a6d35480aa238ee8681fe7454a328c0ab92fea38d0a035215",
+      "recordCount": 479
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p017",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p017.json",
+      "proofSha256": "aab1a101d9ac284e55e8a17e4c78592e89c8d0d74297bc5589495b581a2d0c71",
+      "recordCount": 434
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-p018",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-p018.json",
+      "proofSha256": "c25d9b2241ddd4186a8be6d4a1be1ef83316faf1d9b7394e5851e9c0d525162b",
+      "recordCount": 294
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-u002",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-u002.json",
+      "proofSha256": "ce5f41995b2f8ebbe33937659fc28c515b32b8fc0529636aafb626319a1d90f4",
+      "recordCount": 411
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-u003",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-u003.json",
+      "proofSha256": "f985fd1d457cf0611ec46d413e62875608f1194fd1bbae946c5175e195571599",
+      "recordCount": 343
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-u004",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-u004.json",
+      "proofSha256": "ea0c5fe65631d960166d590ad8742d03029d497648aacc1769cdd51c8d354c89",
+      "recordCount": 47
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-26-u005",
+      "publicationDate": "2026-11-26",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-26-u005.json",
+      "proofSha256": "beb49eaedeb7f0c7a5104510c6d6d4b244304dc2665cf01fdde6f8ba2c8d7d19",
+      "recordCount": 38
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-mv-002",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-mv-002.json",
+      "proofSha256": "8fb087ef36822a88217d0462e8cd471d9aa0e0abf7529d92b3a44b776d2a20bc",
+      "recordCount": 22
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-mv-003",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-mv-003.json",
+      "proofSha256": "6d710a0f9bb9952ee843eaf4cdc2da5b543cfe1b544fc945f3b75047a6a95338",
+      "recordCount": 52
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-mv-004",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-mv-004.json",
+      "proofSha256": "514c6bd95a02f1d6c9c2d9378e03b07777a23cd0bed2bcf80363c421818a4d6d",
+      "recordCount": 1
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-mv-005",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-mv-005.json",
+      "proofSha256": "3f77c520de9c23fa553f39ff4261490d3a7d872361f80bca4e329fa508597f8b",
+      "recordCount": 2
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p021",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p021.json",
+      "proofSha256": "cd7c638a2dec8828648fc68db62ec1968651fc0fbb024981262610906c1b475c",
+      "recordCount": 10
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p022",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p022.json",
+      "proofSha256": "6f338b74c4c0e3ff98c958907c440168e543f5f4ea20821477254eb2bdc9188a",
+      "recordCount": 449
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p023",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p023.json",
+      "proofSha256": "c682828aef893bed57704786fffaa3402c3a4221742423ccbaff83fe73a5710f",
+      "recordCount": 192
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p024",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p024.json",
+      "proofSha256": "4efd7766d969e5cd3fa3aba856f3f81d8d2e2ed5bf9cb578e3379f31e85c06e2",
+      "recordCount": 251
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p025",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p025.json",
+      "proofSha256": "4562ec8c857d0f807aa71386d777e3fcaec2046c588db99046e76f58b60a627b",
+      "recordCount": 18
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p026",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p026.json",
+      "proofSha256": "7cc9616253665a983cda091d430d78f54d8af76da65cc23fe014bab7cc637a66",
+      "recordCount": 112
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p027",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p027.json",
+      "proofSha256": "dc30feb453267dab58079208238383e4097dc2edd746f2642e1bf4c2783b3b15",
+      "recordCount": 22
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p028",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p028.json",
+      "proofSha256": "c148cf9ef9027f16c85d953230e829f87cef3738a18f58a83beb95e43f7a9dfe",
+      "recordCount": 55
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p029",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p029.json",
+      "proofSha256": "1c93e21fa57882dc1f08aa08243d5fee756361cba8fcde55977ea8540415cb1f",
+      "recordCount": 123
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p030",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p030.json",
+      "proofSha256": "fca5094915481e6f8b1eb7b52a890100e4f5920ac5328396983107c683eb3017",
+      "recordCount": 27
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p031",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p031.json",
+      "proofSha256": "75ab857b9ef9e5abeb4f179fde298173a6b868d95b13d5fc3fab453098b54368",
+      "recordCount": 52
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p032",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p032.json",
+      "proofSha256": "a3984465d5846f92b4408db8762cfe6339983350c26d47907a40ba57cea9987c",
+      "recordCount": 48
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p033",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p033.json",
+      "proofSha256": "fc1b609dfff67d2878f54b05c601947e418f508f5edc79a1d13a872f6685e3b3",
+      "recordCount": 39
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p034",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p034.json",
+      "proofSha256": "b2fa5fd8a0134166d2595fac13e2af091b953c07289aa8c1e1284e2089d581bc",
+      "recordCount": 19
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p035",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p035.json",
+      "proofSha256": "dbe320b546ccff7a57f0285e0fbdfe40457175b57877c6c1aa16f831c918624c",
+      "recordCount": 24
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p036",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p036.json",
+      "proofSha256": "4289ed55de577c5a0a71ffad3c29cb879f2351be7e430d536201050a34dd4996",
+      "recordCount": 14
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p037",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p037.json",
+      "proofSha256": "78d4aca9d8a551ed82392c94a1ffaf9f553a4afdffb0b2b3526988ee87a14dd1",
+      "recordCount": 9
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p038",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p038.json",
+      "proofSha256": "e8228e6acb881f032b2ca060b5a6d8341a9bc1c40991e3496b1c3cf1c665b223",
+      "recordCount": 4
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p039",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p039.json",
+      "proofSha256": "f32b6740128a39023867c021dd56197e3c1e99f05c751a1432862b40846b1030",
+      "recordCount": 9
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p040",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p040.json",
+      "proofSha256": "605eac09f46dd1632d1e8585e42c2f97eed79c50bc0979e76009f41bb4fbb094",
+      "recordCount": 10
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p041",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p041.json",
+      "proofSha256": "f840a21b792675f2a9aa77c845931827bd6426a83c96dda0ce48c89cf262edec",
+      "recordCount": 3
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p042",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p042.json",
+      "proofSha256": "680906f53492bae29d590e16a46f28045cec7c3d184f35bde3b92b11c96cd8e5",
+      "recordCount": 20
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p043",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p043.json",
+      "proofSha256": "33bc88ecaa5606fc5a071a9d6c8cf818861390ff50e2be8ac72a34abbb7cf37d",
+      "recordCount": 5
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p044",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p044.json",
+      "proofSha256": "df324deec3c556808cba44268d27e19bf2db89956380dd5b791c4bcfbde5f716",
+      "recordCount": 8
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p045",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p045.json",
+      "proofSha256": "b1f8fd51fe7fbeffdbddab2fb92c792aabec049535ee21c9c2ea32bd2cc0d261",
+      "recordCount": 5
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p046",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p046.json",
+      "proofSha256": "c28f8add864c302740931d29591b3b82314eff760308eab2dda3abf3aedcdedc",
+      "recordCount": 11
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p047",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p047.json",
+      "proofSha256": "c333890f5801e10eda7b9b43600320c90b5f318f58903df44e05b9bcabe4f98d",
+      "recordCount": 13
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p048",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p048.json",
+      "proofSha256": "91370f812b7bb17a678839f23169531550d7c17fd7280fcfee586d3d9a3d3b89",
+      "recordCount": 10
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p049",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p049.json",
+      "proofSha256": "1b04403be9ed67b98b084a9cf633f5809463ae6b107b6bf2e70e172151c717cb",
+      "recordCount": 3
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p050",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p050.json",
+      "proofSha256": "0f46bba0846c16b2ec7d5938ad05c81de1d1c5857fa2eb20d14c64ba8ea67af0",
+      "recordCount": 2
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p051",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p051.json",
+      "proofSha256": "becdc8c7a914713299c0033263a4b82f8077622f5708419dced2eec205316630",
+      "recordCount": 3
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-p052",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-p052.json",
+      "proofSha256": "4e6abd6f298be0b286cb0f933abbce3c193dcf2b45ff2d1d38f5383620442c56",
+      "recordCount": 1
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u006",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u006.json",
+      "proofSha256": "5d179be971fa926a0b27628cbb41bbd3bb4e52750630d384019c19e5973e982a",
+      "recordCount": 499
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u007",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u007.json",
+      "proofSha256": "0a6fc29b7bbf237b482d7e0374b32da09daf9d87cc5c5c95e781e435f4ab0a15",
+      "recordCount": 499
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u008",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u008.json",
+      "proofSha256": "639013cf9394e34e0781bc7d9fd00043ae263c5a18288dd25f5f199c46428e10",
+      "recordCount": 498
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u009",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u009.json",
+      "proofSha256": "6ae69a581053b92aa8378f8b02b83287c9c3e42b366ae423982bdbab0bc0efcb",
+      "recordCount": 494
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u010",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u010.json",
+      "proofSha256": "cbd14116bb82dc8f3a469ba357fa6c26906e7c743681e7d0559484e67729631a",
+      "recordCount": 500
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u011",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u011.json",
+      "proofSha256": "49c4d565c7ad8a46d8842e1ae8f66a3e5eb93195897098432627039696ceb0a2",
+      "recordCount": 500
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u012",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u012.json",
+      "proofSha256": "4a0a5734f07070c742f83d9d971df0d20e2077110a5d2c986ac7ffa85a50ffd4",
+      "recordCount": 497
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u013",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u013.json",
+      "proofSha256": "8d1fa298cc8dc09de94960fa955cce44753007d40a65aed6160e767fadb4a0aa",
+      "recordCount": 486
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u014",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u014.json",
+      "proofSha256": "f7f4929455ad48b2b3c060084d81c73a74587554e4ac4eb4bcc35fc2e8ebf90d",
+      "recordCount": 468
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u016",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u016.json",
+      "proofSha256": "099cad98e55ad193172461d2c8d51632b91f0a6579d9034d217b2fb58b508cfa",
+      "recordCount": 50
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u018",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u018.json",
+      "proofSha256": "45932ffe7aab614c7e6bf2aada59ca722aa84825968a24bcec4397a5b94a1a20",
+      "recordCount": 116
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u019",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u019.json",
+      "proofSha256": "931f9ba0abcf01a694876a60e5ffcef57744248b8cd2ce0a16ed030b9570cbdf",
+      "recordCount": 318
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u020",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u020.json",
+      "proofSha256": "37a342bba34d616c3fd7529448adaa2ee69af1b3e0e64c228105d3661abf5620",
+      "recordCount": 195
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u021",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u021.json",
+      "proofSha256": "4aed9578d9e2fa7b221873b27db43c9e12811e6f2cc68343c78904f940e05a96",
+      "recordCount": 68
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u022",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u022.json",
+      "proofSha256": "8122eaa94fc28f5b3dd4f118347b56e5d3e4a90c4e0f7609a4fcc53ec0b704b9",
+      "recordCount": 184
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u023",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u023.json",
+      "proofSha256": "da109ffd3cd590113f8d5eb36a1e198172424b66cb1b143d4a89cd258ba3517f",
+      "recordCount": 37
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-27-u024",
+      "publicationDate": "2026-11-27",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-27-u024.json",
+      "proofSha256": "6b1a361af4a935a08055e10df72dc7115453c039d7873c0389165e813c5beb87",
+      "recordCount": 3
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-30-mv-006",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-30-mv-006.json",
+      "proofSha256": "a3dde332923c6940843b85a8c20ffe4adf493d158cb5f4adb710bc13ad4e2bb1",
+      "recordCount": 25
+    },
+    {
+      "provider": "npm",
+      "localBatchId": "npm-2026-11-30-mv-007",
+      "publicationDate": "2026-11-30",
+      "proofPath": "/publication-proofs/npm/npm-2026-11-30-mv-007.json",
+      "proofSha256": "2b270358d16146716bf7b18d337a2fc767690cfbae696bb49998108154cd1470",
+      "recordCount": 21
     },
     {
       "provider": "si",
       "localBatchId": "review-v119-2026-11-12-001",
       "publicationDate": "2026-11-12",
       "proofPath": "/publication-proofs/si/review-v119-2026-11-12-001.json",
-      "proofSha256": "95c123de6d44787a073219aa8214cf563f25579f1db7942b6084172f466d0b33",
+      "proofSha256": "416f6e328d011dbfec2d44c99a48aa43ca9d1bdc4403124a74139749bacf39b3",
       "recordCount": 1
     },
     {
@@ -2774,7 +3358,7 @@
       "localBatchId": "si-2026-10-28-001",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-001.json",
-      "proofSha256": "7b4601af277c27737cd48c06c1971f3186f3e78ed452f8b23fb67b1274c8673e",
+      "proofSha256": "78731b0d5db1f922b5ccd8f672535f1c61e54b4c5d0cecdab5b704826bfda657",
       "recordCount": 42
     },
     {
@@ -2782,7 +3366,7 @@
       "localBatchId": "si-2026-10-28-002",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-002.json",
-      "proofSha256": "80bf164439a29832351fc2078a4e444f551b2dbcd90439be812e3e09c5f650e5",
+      "proofSha256": "0deac54ca25960e65c57fa61b7d7f0e750343d644e971f6b6dfbb82756299a9d",
       "recordCount": 90
     },
     {
@@ -2790,7 +3374,7 @@
       "localBatchId": "si-2026-10-28-003",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-003.json",
-      "proofSha256": "d8713edf8bcc470a584863801c4ab38191134d132e47e6d1351f36408d893a69",
+      "proofSha256": "a8456cad8c52c3b14fb2e025b73231e25e20adfbc1ae60f14e841eb89e66249f",
       "recordCount": 4
     },
     {
@@ -2798,7 +3382,7 @@
       "localBatchId": "si-2026-10-28-004",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-004.json",
-      "proofSha256": "6e4824b2a0959b51d30bf5b4e1dcb4d568f9f4f4355e4c5c895f20beb74111c9",
+      "proofSha256": "84ac61203f0d9e99831c42efc757cce2f0e99250ef787967a6928f32c934b368",
       "recordCount": 82
     },
     {
@@ -2806,7 +3390,7 @@
       "localBatchId": "si-2026-10-28-005",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-005.json",
-      "proofSha256": "d3ab97bd545a7069a9538f6955387a008dcdbd154352ec882676569961035d3c",
+      "proofSha256": "045e07e638bbbdbab804fd49e70f3c17566e571d08fd816a7c0636198b2ef9ac",
       "recordCount": 213
     },
     {
@@ -2814,7 +3398,7 @@
       "localBatchId": "si-2026-10-28-006",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-006.json",
-      "proofSha256": "fd84fcc2b736fdb2c251ddcd096a36cd9991e565c36ef159b67b9367b6f31482",
+      "proofSha256": "07f8531fc50dc1bca6a23d2c4d5233680fb29f90d65a4a0d856fb73c04f54e7c",
       "recordCount": 59
     },
     {
@@ -2822,7 +3406,7 @@
       "localBatchId": "si-2026-10-28-007",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-007.json",
-      "proofSha256": "d0d525e8dd1b917d3b1563bcf1064e18489d54eda76f27095cf0cf3f31b9b012",
+      "proofSha256": "7d40cab3f668316ef7e2b854adb63c76a630d2aa8c5154158ab556bb5c1930dd",
       "recordCount": 11
     },
     {
@@ -2830,7 +3414,7 @@
       "localBatchId": "si-2026-10-28-008",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-008.json",
-      "proofSha256": "069c621194ceea029bbc5bc7de1b4e96c2c8cb0efd985c09fdc8215ea53754b7",
+      "proofSha256": "12693d7fc69f82494b2e6f5bdb528fed632fd8de9444e1b57f4cabf55fa4692a",
       "recordCount": 5
     },
     {
@@ -2838,7 +3422,7 @@
       "localBatchId": "si-2026-10-28-009",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-009.json",
-      "proofSha256": "8139de79340723978e480d6fdfbad051cdcb7790ba5e724ffa716a3a8d8c1d9d",
+      "proofSha256": "4d6b838c8ddf446665ebd3a5a116fff18f9e73bf84b535ce8dc4e4df1133152e",
       "recordCount": 1
     },
     {
@@ -2846,7 +3430,7 @@
       "localBatchId": "si-2026-10-28-011",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-011.json",
-      "proofSha256": "4b97d75456493ea69f92d9faa5a088456ec9976560e7b3080020419c12990b0d",
+      "proofSha256": "4679bd43a524b054eaf99c65a4c49cf1190aa6bdcca0c35dbff045324378f8f4",
       "recordCount": 1
     },
     {
@@ -2854,7 +3438,7 @@
       "localBatchId": "si-2026-10-28-012",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-012.json",
-      "proofSha256": "333676a32b174197aefef2ffd039123e4962ff0418fad2b02638b6a891d152e0",
+      "proofSha256": "945231773736d84a382576b717eea4ad29168efa003380f3d175112f77618a40",
       "recordCount": 80
     },
     {
@@ -2862,7 +3446,7 @@
       "localBatchId": "si-2026-10-28-013",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/si/si-2026-10-28-013.json",
-      "proofSha256": "e377a191c6fb06ead32d8727e47eb342dddbab20fe7364a8737d7ce8a254f909",
+      "proofSha256": "ad2f7f17639934a0d350ecdf993d4abba017f90716b53a735873216c69bd5a5d",
       "recordCount": 154
     },
     {
@@ -2870,7 +3454,7 @@
       "localBatchId": "si-2026-10-28-014",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-28-014.json",
-      "proofSha256": "fafffa4f2d91cc70895e49faa1763171e19e0524f0a806de193b696be974c4d0",
+      "proofSha256": "7d411e032a93d20c6bacd3ded377a7bb45a45864b963cdf6d4383aed0fc05cda",
       "recordCount": 16
     },
     {
@@ -2878,7 +3462,7 @@
       "localBatchId": "si-2026-10-29-001",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-001.json",
-      "proofSha256": "907359f9bb8bb77febc8d38f080fe19c00748df13641bce296eeffcb87edfb8b",
+      "proofSha256": "f0e7e1c18d1a7d7996dfc2ed0ae6e2ffe928493b76ca3dc4502e1ae765435b83",
       "recordCount": 10
     },
     {
@@ -2886,7 +3470,7 @@
       "localBatchId": "si-2026-10-29-015",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-015.json",
-      "proofSha256": "4314539d91f2a9bada36296d644c0c4a5d7bacf56cf11c780aec8aa3f05a63c9",
+      "proofSha256": "b74e1b560222cf38c9f0897a7d698234f161e7753479e7d2b90b320379253077",
       "recordCount": 12
     },
     {
@@ -2894,7 +3478,7 @@
       "localBatchId": "si-2026-10-29-016",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-016.json",
-      "proofSha256": "cd44bd8139ce5b909eda759eb2332793409a2d0b8de62bfd47b6a8b40fbcd5f2",
+      "proofSha256": "45f9ed7852f0513f9d87919720acd1473c122eff79236894324a06c4d4a2a0c3",
       "recordCount": 17
     },
     {
@@ -2902,7 +3486,7 @@
       "localBatchId": "si-2026-10-29-017",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-017.json",
-      "proofSha256": "b701b477addce4f65bbdbc881350da4e484b828b61397613e3ddc5e1925bc385",
+      "proofSha256": "87a33e56116b7c1af386898d04e9872b3b231fe1bf9766315494ba61e8f8f874",
       "recordCount": 14
     },
     {
@@ -2910,7 +3494,7 @@
       "localBatchId": "si-2026-10-29-018",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-018.json",
-      "proofSha256": "94062773100bc5d940bfc02331cddcd287dd935220470f9574ed04dee218334f",
+      "proofSha256": "d82f5a447fb04e99e3680f89c51740d09558b301865d71392a3636e4a7339206",
       "recordCount": 12
     },
     {
@@ -2918,7 +3502,7 @@
       "localBatchId": "si-2026-10-29-019",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-019.json",
-      "proofSha256": "5d15d92e0bfec06e0a972bf25e41a78ed3fcde848aa54275518eea6ae27f4908",
+      "proofSha256": "13e43ef4a9fdef7d549fd8dca3ef6c083af1e8adeb130b13bfca1fdf0c70ff4e",
       "recordCount": 11
     },
     {
@@ -2926,7 +3510,7 @@
       "localBatchId": "si-2026-10-29-020",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-020.json",
-      "proofSha256": "c4700d210f3bd7c444c6267cc71b12ae3daddc1760a23daa2b7118f98db4fd07",
+      "proofSha256": "fde84fac72ef1b86a3219bd154d743a3ba4dcbab2e4cc86fe0e766542a31a867",
       "recordCount": 15
     },
     {
@@ -2934,7 +3518,7 @@
       "localBatchId": "si-2026-10-29-021",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-021.json",
-      "proofSha256": "fbd902cc36c8f5dee16010a1abc6c506bc5998935003d7bdf5911282eba231cf",
+      "proofSha256": "aa66aa0abdae65236632783cc6b1c858286339c8f4df108bfca870b5b5c30e2f",
       "recordCount": 18
     },
     {
@@ -2942,7 +3526,7 @@
       "localBatchId": "si-2026-10-29-022",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-022.json",
-      "proofSha256": "2ecdba480fc69dd6b69880a7811842824ac3886a7c65e5238252edacbb34896b",
+      "proofSha256": "ffcb1cc69aab0ea6fa37c55e0afebbb72e3765d775816d61ec57fe7e43cf1bc9",
       "recordCount": 14
     },
     {
@@ -2950,7 +3534,7 @@
       "localBatchId": "si-2026-10-29-023",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-023.json",
-      "proofSha256": "0787fe38e92cb4d25871618357495441f28059f89a463a385e33d399e897183e",
+      "proofSha256": "478e348b22eab25421f62665a10edc1f8f17b9825574e54a4408086bc155e625",
       "recordCount": 15
     },
     {
@@ -2958,7 +3542,7 @@
       "localBatchId": "si-2026-10-29-024",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-024.json",
-      "proofSha256": "36f1fe123e1ac8a64a5945a10cf884db860da3d3e2d21378ba897259d6dd2540",
+      "proofSha256": "f62ed5f05aa489f938badd69b9c6a863e2f31b48e4ea384566087aab607e1a2e",
       "recordCount": 18
     },
     {
@@ -2966,7 +3550,7 @@
       "localBatchId": "si-2026-10-29-025",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-025.json",
-      "proofSha256": "51cfbe1a4b4fca2a8644181fba67ead32103dd37d74dfc082e6d47d7550da9b9",
+      "proofSha256": "90e91903c94dec8388cd8748a2067d00bb7181c7102daed7ee3ac08c8125e88c",
       "recordCount": 12
     },
     {
@@ -2974,7 +3558,7 @@
       "localBatchId": "si-2026-10-29-026",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/si/si-2026-10-29-026.json",
-      "proofSha256": "d8e8d78aed37e3cf8e9f2e26ad3153b32f808396ce9a257bb74692dad75f7ede",
+      "proofSha256": "a66ac250e63d54138bf59b9f16350bfaa52d1746fef219cb75aae75f63021e74",
       "recordCount": 2
     },
     {
@@ -2982,7 +3566,7 @@
       "localBatchId": "si-2026-11-03-001",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/si/si-2026-11-03-001.json",
-      "proofSha256": "bf812b12a17f24d04a5441939d9808dd7b7bcff0fbafab1ff06410f54ad7c186",
+      "proofSha256": "c36cb07f5216afd36a4058fc3c5f10e9b02d21e53e4d780c24c39af5866a367b",
       "recordCount": 23
     },
     {
@@ -2990,7 +3574,7 @@
       "localBatchId": "si-2026-11-03-002",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/si/si-2026-11-03-002.json",
-      "proofSha256": "c07f5cebe51ddcfa4e6ca83ea520529aa9e919bc88265b518fc791dc9c5fcff2",
+      "proofSha256": "2e4c84e5fde0694ee0c1069cee69ed460bdac1e01c45aad29ce44e635e762e9c",
       "recordCount": 12
     },
     {
@@ -2998,7 +3582,7 @@
       "localBatchId": "si-2026-11-03-003",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/si/si-2026-11-03-003.json",
-      "proofSha256": "0bc36197a3354b976e86095bed9757958b8ab80f1f7939acbf308ce277dc4681",
+      "proofSha256": "431d280e5ca942ea105d69c16adcbd8b83affc6ad9fd1f5b63cb1945caa715b3",
       "recordCount": 9
     },
     {
@@ -3006,7 +3590,7 @@
       "localBatchId": "si-2026-11-03-004",
       "publicationDate": "2026-11-03",
       "proofPath": "/publication-proofs/si/si-2026-11-03-004.json",
-      "proofSha256": "18699ddce60fc8d22ea2099ed90db82d13b3f4accb09ad5d0024cbd077defa74",
+      "proofSha256": "63c0989724ceb14839b4fd3c40d07791190dfb9894a850ea25ee0d8d32d94e6a",
       "recordCount": 3
     },
     {
@@ -3014,7 +3598,7 @@
       "localBatchId": "si-2026-11-05-905",
       "publicationDate": "2026-11-05",
       "proofPath": "/publication-proofs/si/si-2026-11-05-905.json",
-      "proofSha256": "d303e38d2bd1d7e3cdf0ffd274f411035e6b6a61bdc2819daa096f67fff94962",
+      "proofSha256": "575345286ff7b6c1bf2f70df1f63c994ec245d918eab7abcb4ea5a9a53d0d769",
       "recordCount": 4
     },
     {
@@ -3022,7 +3606,7 @@
       "localBatchId": "si-2026-11-09-001",
       "publicationDate": "2026-11-09",
       "proofPath": "/publication-proofs/si/si-2026-11-09-001.json",
-      "proofSha256": "072b34e15bba503c7266eefe319108e72b0aa4537caa6a10c710ec60f2ed08e0",
+      "proofSha256": "45ceee3f39e8c471b846f39858ca681a7d8932ef119fea2fd2a59400b9567af8",
       "recordCount": 2
     },
     {
@@ -3030,7 +3614,7 @@
       "localBatchId": "si-bulk-2026-11-11-001",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/si/si-bulk-2026-11-11-001.json",
-      "proofSha256": "055b014c637ef3501b0b8092193b4f442ef064f21ec2c6b7a7b5e606737001fa",
+      "proofSha256": "06254989742e9993123eb5aee261089f9774518832c273ecd422e1705c355b56",
       "recordCount": 38
     },
     {
@@ -3038,7 +3622,7 @@
       "localBatchId": "si-bulk-2026-11-11-002",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/si/si-bulk-2026-11-11-002.json",
-      "proofSha256": "5b82464cb10bfd8af8900f6c448fdd56e85e12222ab7ba02b84d4d7388b06939",
+      "proofSha256": "75c5c1f685867b781d05c52b8b5d09457fd35e14d5ca81752a7d477a49c7cf51",
       "recordCount": 44
     },
     {
@@ -3046,7 +3630,7 @@
       "localBatchId": "si-bulk-2026-11-11-003",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/si/si-bulk-2026-11-11-003.json",
-      "proofSha256": "e119f31ef8a204e9f3b02a9bff5f987afdeb21e929db834548e06ea307054efd",
+      "proofSha256": "48a3d03abc8f8d882ba761d9e86f027c09a973fd33555bc1957dd05a5f6da461",
       "recordCount": 47
     },
     {
@@ -3054,7 +3638,7 @@
       "localBatchId": "si-bulk-2026-11-18-001",
       "publicationDate": "2026-11-18",
       "proofPath": "/publication-proofs/si/si-bulk-2026-11-18-001.json",
-      "proofSha256": "d755141c87b6ff487ec209a05a7183811f78fadde5f87f39ba2af0cec1b37d57",
+      "proofSha256": "2f687215eb31e13821040556770d9f846db55f5b8584293cfc605e1d36f01a04",
       "recordCount": 17
     },
     {
@@ -3062,7 +3646,7 @@
       "localBatchId": "si-reconcile-2026-11-11-001",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-001.json",
-      "proofSha256": "2c6c2d73d499d4239c0040a27287568ccc79715c26f2ae27f462a9f523e56be1",
+      "proofSha256": "cce25c58947cb842383c318ff2b109f429ac1b86fe89d6345acc5310a4d9e7c1",
       "recordCount": 141
     },
     {
@@ -3070,7 +3654,7 @@
       "localBatchId": "si-reconcile-2026-11-11-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-002.json",
-      "proofSha256": "04757eb4f7b80a6ae57c77c0cf7dd4f53a9c33d471362b3c586033c2345b0f97",
+      "proofSha256": "9f04c4e07d4cb941fef68937f04667cf795e56737b5cc1271d3b8a96dd57d4b1",
       "recordCount": 128
     },
     {
@@ -3078,7 +3662,7 @@
       "localBatchId": "si-reconcile-2026-11-11-003",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-003.json",
-      "proofSha256": "0522c995fd65cbdb4b5946a1b53d6a1532526f8ebfebd12df300914711a16a42",
+      "proofSha256": "d05dff5c2deff4abd64912dc61734da2db4babfe0bfe50dd6aba8b9cff6347f0",
       "recordCount": 143
     },
     {
@@ -3086,7 +3670,7 @@
       "localBatchId": "si-reconcile-2026-11-11-004",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-004.json",
-      "proofSha256": "376d436461b5ad79a2796c28e13041c8dbabc4fe6b6beb4fc02d83727a317ab5",
+      "proofSha256": "10d81a93c654392eede980c3055c3773c9faaef283cf4760d0c73449e5b2feca",
       "recordCount": 134
     },
     {
@@ -3094,7 +3678,7 @@
       "localBatchId": "si-reconcile-2026-11-11-005",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-005.json",
-      "proofSha256": "1ca02b269b99b89f467d66ad04126e1ae4492e0fa2b8676789241899f6090400",
+      "proofSha256": "c4f73fab1e2d122f5db0093218557219e3a3c569ed069f313203e4be38724d89",
       "recordCount": 147
     },
     {
@@ -3102,7 +3686,7 @@
       "localBatchId": "si-reconcile-2026-11-11-006",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-006.json",
-      "proofSha256": "ee20b9e14f5dbde879c962c7c3cf837b5a11e31d0c4af93558f7af9521db1dee",
+      "proofSha256": "0611aeafa4f58ca9cf876dc0c66056e0baadad3ea1e6880e14c94fb4561713ab",
       "recordCount": 167
     },
     {
@@ -3110,7 +3694,7 @@
       "localBatchId": "si-reconcile-2026-11-11-007",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-007.json",
-      "proofSha256": "84a049dc23b41778f79d698e97108aecd7223635d3f81213f3cda9d0870733aa",
+      "proofSha256": "0dd537771ccdd3be2e2dd5e079d5cfc4817501d11f950b6a7f19f5bd8b56348d",
       "recordCount": 151
     },
     {
@@ -3118,7 +3702,7 @@
       "localBatchId": "si-reconcile-2026-11-11-008",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-008.json",
-      "proofSha256": "a4472cd503df040226235365f44811962b07086d215f414795c03cfbe07a2218",
+      "proofSha256": "4df846869a8c8f2ee28697764ad8cc2670b493f676ce89f7759b55251167f004",
       "recordCount": 3
     },
     {
@@ -3126,7 +3710,7 @@
       "localBatchId": "si-reconcile-2026-11-11-009",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/si/si-reconcile-2026-11-11-009.json",
-      "proofSha256": "a0916fcfc19d371c352cb91fe0bd2354565a5810e7381fc28c7e6e33ec95a9ee",
+      "proofSha256": "40537d17874ad66e81818d8277e82e9886e142bb5379fdf273f1417373db5726",
       "recordCount": 1
     },
     {
@@ -3134,7 +3718,7 @@
       "localBatchId": "v109-si-approx-2026-11-11-001",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/si/v109-si-approx-2026-11-11-001.json",
-      "proofSha256": "0c8d6ef88245d1522b28a2a6832c6ff4bf629639e6958f05ed0466bed1f183ad",
+      "proofSha256": "64560685c319cd31ff10302c338b9849c8e7bd91c9b0a3b6a0cf0c919efc85ab",
       "recordCount": 5
     },
     {
@@ -3142,7 +3726,7 @@
       "localBatchId": "v109-si-approx-2026-11-11-002",
       "publicationDate": "2026-11-11",
       "proofPath": "/publication-proofs/si/v109-si-approx-2026-11-11-002.json",
-      "proofSha256": "048666bbf385938a759c52503561760f4be4c28af1a2585d1c023af686eb3095",
+      "proofSha256": "4070a854626a24ed0bfed642e87bf821e6acd44bd7424a47df5fd9a122f8dc2f",
       "recordCount": 3
     },
     {
@@ -3150,7 +3734,7 @@
       "localBatchId": "review-v142-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/wellcome/review-v142-2026-11-13-001.json",
-      "proofSha256": "c19eda4c58c0a0a9f0748fdf25406a6577e57acb467d4724baef5b52f99d9027",
+      "proofSha256": "5866f28717e15cbee3e8642b69a2d62b5a49a88af4c0b3ac2fb4f5c8853ae26f",
       "recordCount": 1
     },
     {
@@ -3158,7 +3742,7 @@
       "localBatchId": "review-v143-2026-11-13-001",
       "publicationDate": "2026-11-13",
       "proofPath": "/publication-proofs/wellcome/review-v143-2026-11-13-001.json",
-      "proofSha256": "75d8af75b1f138147a632c79fe782059222051e330ddca4b20c136e30d4f0ebc",
+      "proofSha256": "1684198b35ccc2ccd6f53a52c80968140b7f1e36180b9f50b63050cb3f93de34",
       "recordCount": 1
     },
     {
@@ -3166,7 +3750,7 @@
       "localBatchId": "v76-visual-2026-11-10-002",
       "publicationDate": "2026-11-10",
       "proofPath": "/publication-proofs/wellcome/v76-visual-2026-11-10-002.json",
-      "proofSha256": "282a1ed6478278939adc0cf0a786ef9b453f2b3ab7267d56f6ee69dc256eca6b",
+      "proofSha256": "e91e537e9e6b5b4517a35d5fe49b2de5a9b6dbb62d502598ff3e48022d8dab30",
       "recordCount": 1
     },
     {
@@ -3174,7 +3758,7 @@
       "localBatchId": "wellcome-2026-10-28-001",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-001.json",
-      "proofSha256": "d88c94be2bd14d2eec9c2c24ab5b7cf9fd4b1ec6486540cd75f59f030a3b237f",
+      "proofSha256": "11a11665ef57f748ef6196852428485f2750b28798989166df233d102d515475",
       "recordCount": 12
     },
     {
@@ -3182,7 +3766,7 @@
       "localBatchId": "wellcome-2026-10-28-002",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-002.json",
-      "proofSha256": "f128a8df92fef118cbf2748cab7d9e069ce074bf6e73f51b1b096185ae98e9b8",
+      "proofSha256": "756fb933b0223e475df8e0989b38bc050058e5a30fe71b03e3a0da054d56ee8b",
       "recordCount": 39
     },
     {
@@ -3190,7 +3774,7 @@
       "localBatchId": "wellcome-2026-10-28-003",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-003.json",
-      "proofSha256": "77bf244ef284cc2ab85419b6fbe9b855ba3bad3438731df815af87c171ee2f92",
+      "proofSha256": "e181473230e6b8c06ab050c21f9f17d971832597bdf8cd57626808b207c0a36f",
       "recordCount": 47
     },
     {
@@ -3198,7 +3782,7 @@
       "localBatchId": "wellcome-2026-10-28-004",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-004.json",
-      "proofSha256": "fbce64c21d0927bbb44303c8fb003b12f55be6a743f32604561d672ca8ef5200",
+      "proofSha256": "0da9dd6f9681181230d3576cc7c57d4529d9e52d06d9f52eee5371a322470d34",
       "recordCount": 22
     },
     {
@@ -3206,7 +3790,7 @@
       "localBatchId": "wellcome-2026-10-28-005",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-005.json",
-      "proofSha256": "d382a59bf930be54770eec576f59dbf3be5f9d1fc2daf866dc8bacc66ee1703f",
+      "proofSha256": "a98e80b8e7642a30f2fc01cff9afae1bdedd42a9322a336ea55285e8881a60c6",
       "recordCount": 19
     },
     {
@@ -3214,7 +3798,7 @@
       "localBatchId": "wellcome-2026-10-28-006",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-006.json",
-      "proofSha256": "40ca85afd547e8eb5fc2ea293a0b81b8368dcec92309ab41bff53a15d8423438",
+      "proofSha256": "7f523f7b4fb9827e8e4924020ca34da3c96946b95764e3a84331da1d588a6063",
       "recordCount": 14
     },
     {
@@ -3222,7 +3806,7 @@
       "localBatchId": "wellcome-2026-10-28-008",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-008.json",
-      "proofSha256": "2853d155e174630e8f3945c50d9ae1bb51d1c5adeef1cee11c15567598aa7fd9",
+      "proofSha256": "17b03152fe74c24d3c772c618fae94882ff9bc50fe95fa224bdb1b3db65f1f6e",
       "recordCount": 9
     },
     {
@@ -3230,7 +3814,7 @@
       "localBatchId": "wellcome-2026-10-28-009",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-009.json",
-      "proofSha256": "63502d78172207eb1737ebe45d2b6a5a44dcac31cc55db16d0bf22a99d758f44",
+      "proofSha256": "f8c1fc5cf1cc6eab45b1382b47e5e881c7d01b774701002b4cd58b51d70c3673",
       "recordCount": 6
     },
     {
@@ -3238,7 +3822,7 @@
       "localBatchId": "wellcome-2026-10-28-010",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-010.json",
-      "proofSha256": "b235623036cac5f29606e9eeb6a860c062568b0be25f783be7c65c8e3406730c",
+      "proofSha256": "7e9d6bf69710ec3ce7aed41b80f075403bf818674c078420e8d623db9755e394",
       "recordCount": 10
     },
     {
@@ -3246,7 +3830,7 @@
       "localBatchId": "wellcome-2026-10-28-011",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-011.json",
-      "proofSha256": "d1589cd1352309c7986cee8294a97c140f01516879cc25534182337e332c999c",
+      "proofSha256": "cdb9230df0acdb514f3dd65f47ff1a284104566e970a5e54c4231e70e9a21a9c",
       "recordCount": 15
     },
     {
@@ -3254,7 +3838,7 @@
       "localBatchId": "wellcome-2026-10-28-012",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-012.json",
-      "proofSha256": "8d64296d27dce05c94b444bacb9a806c11ec6780714721e21d27e62f29b39d55",
+      "proofSha256": "575c223ef3365b094dc3b7523de1168bc7796e6b17f031188031ea4c05e89d1d",
       "recordCount": 7
     },
     {
@@ -3262,7 +3846,7 @@
       "localBatchId": "wellcome-2026-10-28-013",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-013.json",
-      "proofSha256": "0450840d32a0b787913e2bc500abd1eecfe551f1f6187024b64ba9fede0ac6b6",
+      "proofSha256": "4a8fe88fbf35104c59855d76c49642ec9a709cd688ccab67ec5276ad1169baaa",
       "recordCount": 7
     },
     {
@@ -3270,7 +3854,7 @@
       "localBatchId": "wellcome-2026-10-28-015",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-015.json",
-      "proofSha256": "2f5e057b5366e8038544d6429c1421f748312f421a49b7ef15a10e9543693789",
+      "proofSha256": "d8d99d87b9ed2096bf9b7f43d91b92a686fb739221e23d66c59564c458f2deed",
       "recordCount": 7
     },
     {
@@ -3278,7 +3862,7 @@
       "localBatchId": "wellcome-2026-10-28-018",
       "publicationDate": "2026-10-28",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-018.json",
-      "proofSha256": "de7a09975cdc5a8980ab89e59fa1a3e26826f363a11949e48c6a6b89e0d95f4c",
+      "proofSha256": "71c01908e8b8815aff32587d71018717d93b58b5f436bf100d1ae3ab9039393a",
       "recordCount": 18
     },
     {
@@ -3286,7 +3870,7 @@
       "localBatchId": "wellcome-2026-10-28-019",
       "publicationDate": "2026-10-29",
       "proofPath": "/publication-proofs/wellcome/wellcome-2026-10-28-019.json",
-      "proofSha256": "d4bbd5d46004a675ece52ff458808ff1d9f27ba72fa1edd15b09c5f96a689af9",
+      "proofSha256": "70c499aa6abfe27353a8ecf1efc6e3110d82d987a9fb13af256596272a54dc02",
       "recordCount": 47
     }
   ]
