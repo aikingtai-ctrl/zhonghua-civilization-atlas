@@ -966,11 +966,22 @@ def zh_catalog_loader_references(source: str) -> tuple[str, list[str]]:
     if not base_rel or not base_rel.endswith(".json.gz"):
         raise ValueError("catalog-loader.js has an unsafe catalog reference")
 
-    marker = "for(const src of " if "for(const src of " in source else "const __jtLoads="
-    pos = source.find(marker)
-    if pos < 0:
+    raw_list = None
+    for marker in ("const scripts=", "const __jtLoads=", "for(const src of "):
+        search_from = 0
+        while True:
+            pos = source.find(marker, search_from)
+            if pos < 0:
+                break
+            tail = source[pos + len(marker):].lstrip()
+            if tail.startswith("["):
+                raw_list, _ = json.JSONDecoder().raw_decode(tail)
+                break
+            search_from = pos + len(marker)
+        if raw_list is not None:
+            break
+    if raw_list is None:
         raise ValueError("catalog-loader.js has no ordered script list")
-    raw_list, _ = json.JSONDecoder().raw_decode(source[pos + len(marker):])
     if not isinstance(raw_list, list) or not raw_list:
         raise ValueError("catalog-loader.js has an empty script list")
     scripts = []
@@ -1012,18 +1023,26 @@ def optimize_zh_catalog_loader(data: bytes) -> bytes:
         source_list = m_prev.group(1)
         span_s, span_e = m_prev.span()
     else:
-        marker = "for(const src of "
-        start = source.find(marker)
-        if start < 0 or not source.startswith("(async()=>{"):
-            raise ValueError("unknown catalog-loader.js shape; refusing an unsafe rewrite")
-        list_start = start + len(marker)
-        _, consumed = json.JSONDecoder().raw_decode(source[list_start:])
-        list_end = list_start + consumed
         old_tail = ")await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=src;script.onload=resolve;script.onerror=()=>reject(Error('脚本加载失败：'+src));document.body.append(script)});"
-        if not source.startswith(old_tail, list_end):
-            raise ValueError("unknown catalog-loader.js loading loop; refusing an unsafe rewrite")
-        source_list = source[list_start:list_end]
-        span_s, span_e = start, list_end + len(old_tail)
+        named_loop = "for(const src of scripts" + old_tail
+        if not source.startswith("(async()=>{"):
+            raise ValueError("unknown catalog-loader.js shape; refusing an unsafe rewrite")
+        named_pos = source.find(named_loop)
+        if "const scripts=[" in source and named_pos >= 0:
+            source_list = "scripts"
+            span_s, span_e = named_pos, named_pos + len(named_loop)
+        else:
+            marker = "for(const src of "
+            start = source.find(marker)
+            if start < 0:
+                raise ValueError("unknown catalog-loader.js shape; refusing an unsafe rewrite")
+            list_start = start + len(marker)
+            _, consumed = json.JSONDecoder().raw_decode(source[list_start:])
+            list_end = list_start + consumed
+            if not source.startswith(old_tail, list_end):
+                raise ValueError("unknown catalog-loader.js loading loop; refusing an unsafe rewrite")
+            source_list = source[list_start:list_end]
+            span_s, span_e = start, list_end + len(old_tail)
 
     replacement = (
         "const __jtLoads=" + source_list
@@ -1034,6 +1053,13 @@ def optimize_zh_catalog_loader(data: bytes) -> bytes:
         + "await Promise.all(__jtLoads);"
     )
     patched = source[:span_s] + replacement + source[span_e:]
+    preload_loop = 'for(const src of scripts){const link=document.createElement("link");link.rel="preload";link.as="script";link.href=src;document.head.append(link)}'
+    if preload_loop in patched:
+        patched = patched.replace(
+            preload_loop,
+            "for(const src of scripts){if(typeof window!=='undefined'&&window.__JT_SKIP_P2__&&window.__JT_SKIP_P2__(src))continue;const link=document.createElement(\"link\");link.rel=\"preload\";link.as=\"script\";link.href=src;document.head.append(link)}",
+            1,
+        )
     m_fetch_block = re.search(
         r"""(const response=await fetch\((['"])([^'"]+\.json\.gz(?:\?[^'"]*)?)\2\);.*?window\.ARCHIVE_DATA=JSON\.parse\(await new Response\(decoded\)\.text\(\)\);)""",
         patched,
